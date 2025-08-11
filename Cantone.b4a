@@ -1,0 +1,3858 @@
+﻿Build1=Cantone,cantone.appmobile
+File1=15202577_1813253225583262_183868807648567288_n.jpg
+File10=EditUser.bal
+File11=Facebook.png
+File12=Favorites.bal
+File13=female.png
+File14=FirstLoad.bal
+File15=gglibero.jpg
+File16=GiornoOrario.bal
+File17=immagine1.png
+File18=immagine10.png
+File19=immagine2.png
+File2=ActionsEdit.bal
+File20=immagine3.png
+File21=immagine4.png
+File22=immagine5.png
+File23=immagine6.png
+File24=immagine7.png
+File25=immagine8.jpg
+File26=immagine8.png
+File27=immagine9.png
+File28=Infos.bal
+File29=intestazione_grey_small.png
+File3=Card1.bal
+File30=liceo-cantone.png
+File31=LoadingView.bal
+File32=logo_scuola_scontorn.png
+File33=male.png
+File34=Menu.bal
+File35=modern.jpg
+File36=moodle.png
+File37=navHeaderLayout.bal
+File38=Orario.bal
+File39=PanelWeb.bal
+File4=CardAvviso.bal
+File40=PullToRefresh.bal
+File41=PullToRefreshHome.bal
+File42=Ricerca.bal
+File43=Scegli.bal
+File44=Settings.bal
+File45=ShowArticle.bal
+File46=studentfemale.png
+File47=studentmale.png
+File48=teacherfemale.png
+File49=teachermale.png
+File5=CardEvento.bal
+File50=ue.css
+File51=ZoomImmagine.bal
+File6=CardEvento2.bal
+File7=CardFav.bal
+File8=classic.jpg
+File9=Condizioni.bal
+FileGroup1=Default Group
+FileGroup10=Default Group
+FileGroup11=Default Group
+FileGroup12=Default Group
+FileGroup13=Default Group
+FileGroup14=Default Group
+FileGroup15=Default Group
+FileGroup16=Default Group
+FileGroup17=Default Group
+FileGroup18=Default Group
+FileGroup19=Default Group
+FileGroup2=Default Group
+FileGroup20=Default Group
+FileGroup21=Default Group
+FileGroup22=Default Group
+FileGroup23=Default Group
+FileGroup24=Default Group
+FileGroup25=Default Group
+FileGroup26=Default Group
+FileGroup27=Default Group
+FileGroup28=Default Group
+FileGroup29=Default Group
+FileGroup3=Default Group
+FileGroup30=Default Group
+FileGroup31=Default Group
+FileGroup32=Default Group
+FileGroup33=Default Group
+FileGroup34=Default Group
+FileGroup35=Default Group
+FileGroup36=Default Group
+FileGroup37=Default Group
+FileGroup38=Default Group
+FileGroup39=Default Group
+FileGroup4=Default Group
+FileGroup40=Default Group
+FileGroup41=Default Group
+FileGroup42=Default Group
+FileGroup43=Default Group
+FileGroup44=Default Group
+FileGroup45=Default Group
+FileGroup46=Default Group
+FileGroup47=Default Group
+FileGroup48=Default Group
+FileGroup49=Default Group
+FileGroup5=Default Group
+FileGroup50=Default Group
+FileGroup51=Default Group
+FileGroup6=Default Group
+FileGroup7=Default Group
+FileGroup8=Default Group
+FileGroup9=Default Group
+Group=Default Group
+Library1=core
+Library10=reflection
+Library11=phone
+Library12=ime
+Library13=viewsex
+Library14=excel
+Library15=ahviewpager
+Library16=webviewextras2
+Library17=okhttp
+Library2=appcompat
+Library3=stringutils
+Library4=xcustomlistview
+Library5=javaobject
+Library6=xui
+Library7=designsupport
+Library8=xmllayoutbuilder
+Library9=runtimepermissions
+ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="5" android:targetSdkVersion="29"/>~\n~<supports-screens android:largeScreens="true" ~\n~    android:normalScreens="true" ~\n~    android:smallScreens="true" ~\n~    android:anyDensity="true"/>)~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~CreateResourceFromFile(Macro, Themes.DarkTheme)~\n~'End of default text.~\n~~\n~SetApplicationAttribute(android:theme, "@style/MyAppTheme")~\n~~\n~'Tell the system that we want to draw the SystemBarBackgrounds and~\n~'make the StatusBar transparent.~\n~CreateResource(values, theme.xml,~\n~<resources>~\n~    <style name="MyAppTheme" parent="@style/Theme.AppCompat.Light">~\n~        <item name="colorPrimary">#FFFFCC00</item>~\n~        <item name="colorPrimaryDark">#FFDAA520</item>~\n~        <item name="colorAccent">#FF5522</item>~\n~		<item name="android:windowDrawsSystemBarBackgrounds">true</item>~\n~		<item name="windowNoTitle">true</item>~\n~		<item name="windowActionBar">false</item>~\n~		<item name="windowActionModeOverlay">true</item>~\n~		<item name="android:statusBarColor">@android:color/transparent</item>~\n~    </style>~\n~</resources>~\n~)~\n~~\n~'Per togliere dal multitasking~\n~'SetActivityAttribute(Main, android:resizeableActivity, "false")~\n~~\n~'Fix per Tablet~\n~AddManifestText(<uses-feature android:name="android.hardware.telephony" android:required="false"/>)~\n~~\n~'Fix per la tastiera~\n~'SetActivityAttribute(Main, android:windowSoftInputMode, stateVisible)
+Module1=Changelog
+Module10=SearchView
+Module11=Starter
+Module12=Visualizza
+Module2=CLVSwipe
+Module3=Codici
+Module4=HttpJob
+Module5=HttpUtils2Service
+Module6=ImageSlider
+Module7=MostraCondizioni
+Module8=NB6
+Module9=Notifiche_Cantone
+NumberOfFiles=51
+NumberOfLibraries=17
+NumberOfModules=12
+Version=9.8
+@EndOfDesignText@
+#Region  Project Attributes 
+	#ApplicationLabel: Cantone APP
+	#VersionCode: 296
+	#VersionName: 2.9.6
+	#SupportedOrientations: unspecified
+	#CanInstallToExternalStorage: False
+#End Region
+#Extends: android.support.v7.app.AppCompatActivity
+#AdditionalRes: "..\resource"
+
+#Region  Activity Attributes 
+	#FullScreen: False
+	#IncludeTitle: True
+#End Region
+
+#Region Dichiarazioni
+Sub Process_Globals
+	'Url usato per tutto
+	Public veryurl As String = "https://www.cantone.edu.it/web/"
+	
+	Private xui As XUI
+	Private rp As RuntimePermissions
+	Dim LoadTimer As Timer
+	
+	Public page As Int = 0
+	Public finecircolari As Boolean = False
+	Public AlreadyChecking As Boolean = False
+	
+	Public errortype As String = ""
+	Private SlideTimer As Timer
+End Sub
+
+Sub Globals
+	'Principali
+	Private mode As String = "classic"
+	Private CurrentCLV As CustomListView
+	Dim snack As DSSnackbar
+	Private DSBottomNavigationView1 As DSBottomNavigationView
+	Private NavDrawer As DSNavigationDrawer
+	Private ToolBar As ACToolBarLight
+	Private ScegliElementi As DSBottomNavigationView
+	Private avviata As Boolean = False
+	Private TimmyPanel As Panel
+	Private finishload As Boolean = True
+	Private latestdialog As String = ""
+	
+	'Per Menu Principale
+	Private xml As XmlLayoutBuilder
+	Private PanelDefault As Panel
+	Private SlideShow As ImageSlider
+	Private CLVD As CustomListView
+	Private PanelLoad As Panel
+	Private PanelOther As Panel
+	Private got As Boolean = False
+	Dim numeroselezionato As Int = 1
+	Dim recentview As String = "home"
+	Dim PanelMenu As Panel
+	Dim ultimoavviso As B4XView = Null
+	Dim ultimecircolari As B4XView = Null
+	Private NoticeTitle As Label
+	Private NoticeDescription As Label
+	Private PanelNotice As Panel
+	Private SwipeHome As CLVSwipe
+	Private ProgressBarHome As ProgressBar
+	Private lblPullToRefreshHome As Label
+	Private reloadinfos As Boolean = False
+	Private ReadMoreNotice As Label
+	Private PanelNothingHeight As Int
+	
+	'Per Lista Circolari
+	Public indirizzi As List
+	Dim url As String = veryurl & "circolari?format=feed&type=rss&start=" & 0
+	Dim notop As Boolean = False
+	Public CLV1 As CustomListView
+	Private lblTitle As Label
+	Private lblAction1 As Label
+	Private lblAction2 As Label
+	Private lblDate As Label
+	Private selected As Int
+	Private reloadmode As Boolean = False
+	Private lblPullToRefresh As B4XView
+	Private ProgressBar1 As B4XView
+	Private Swipe As CLVSwipe
+	Dim numeroselezionato2 As Int = 2
+	Dim numeroarticoliperpage As Int = 30
+	Dim pagenotizia As Int = 0
+	Dim scrollato As Boolean = False
+	Dim scrollaa As Int
+	Private lblDescrizione As Label
+	Private lblDescrizioneMore As Label
+    
+	'Per Lista Preferiti
+	Private CLV2 As CustomListView
+	Dim NoFav As Panel
+	Private lblTitleFav As Label
+	Private lblAction1Fav As Label
+	Private lblAction2Fav As Label
+	Private lblDateFav As Label
+	Private lblNumFav As Label
+	Private preferiti As List
+	Private reloadfav As Boolean = False
+	Private lblDescrizioneFav As Label
+	Private lblDescrizioneMoreFav As Label
+	
+	'Per Pannello Tutorial
+	Private TutorialPanel As Panel
+	
+	'Per Impostazioni
+	Private CLV3 As CustomListView
+	Private ResetPanel As Panel
+	Private FunctionsPanel As Panel
+	Private UpdatePanel As Panel
+	Private checkseen As CheckBox
+	Private LoadSet As Boolean
+	Private LabelVersion As Label
+	Private PanelInfoSettings As Panel
+	Private DetermineTime As SeekBar
+	Private DetermineTimeText As Label
+	Private checkcircolari As CheckBox
+	Private checknotice As CheckBox
+	Private checkonlywifi As CheckBox
+	Private StylePanel As Panel
+	Private checksavefav As CheckBox
+	Private ClassicStyle As Button
+	Private NewStyle As Button
+	Private AttivitaPanel As Panel
+	Private ButtonActHome As Button
+	Private ButtonActNotizie As Button
+	Private ButtonActOrario As Button
+	Private checkeventi As CheckBox
+	Private checknotifiche As Switch
+	
+	'Per Cronologia Circolari
+	Private RecentCirc1 As Label
+	Private RecentCirc2 As Label
+	Private RecentCirc3 As Label
+	Private RecentCirc As List
+	Private CircolariPanel As Panel
+	
+	'Per la Ricerca
+	Private SearchView1 As SearchView
+	Private ime As IME
+	Dim latestsearchrem As String = "circolari"
+	Private SearchCircolari As Button
+	Private SearchNotizie As Button
+	
+	'Per la Pagina Informazioni
+	Private CLV4 As CustomListView
+	Private ContactsPanel As Panel
+	Private LinkScroll As CustomListView
+	Private LinkName As Label
+	Private PanelWeb As Panel
+	Private WebSite As Button
+	Public LinkList As List
+	Private PhonePanel As Panel
+	Private ContactMePanel As Panel
+	Private SchoolInfoPanel As Panel
+	Private SchoolInfo As Label
+	Private MeDescription As Label
+	Private PanelAboutMe As Panel
+	
+	'Per gli Orari
+	Private CLV5 As CustomListView
+	Private DocentiPanel As Panel
+	Private DocenteLabel As Label
+	Private GiornoLabel As Label
+	Private ora1 As Label
+	Private ora2 As Label
+	Private ora3 As Label
+	Private ora4 As Label
+	Private ora5 As Label
+	Private ora6 As Label
+	Private ImageLibero As ImageView
+	
+	'Per il Pannello Utente
+	Private NomeUtente As DSFloatLabelEditText
+	Private PanelNothing As Panel
+	Private PanelNothing2 As CustomListView
+	Private UserText As Label
+	Private UserControl As Label
+	Private primavolta As Boolean = False
+	Private SaveUser As Button
+	
+	'Per il Pannello Eventi Scuola
+	Private LoadEventProgress As ProgressBar
+	Private PanelRecentEvents As Panel
+	Private PanelRecentEvents2 As AHViewPager
+	Private PC As AHPageContainer
+	Private listaeventi As List
+	Private DataEvento As Label
+	Private TitoloEvento As Label
+	Private DescrizioneEvento As Label
+	Private NumeroEvento As Label
+	Private EventTabs As DSTabLayout
+	Private ReadMoreEvent As Label
+	Dim reloadevents As Boolean = False
+	Private LuogoEvento As Label
+	Private IconaEvento As Label
+	
+	'Per Pannello Azioni Rapide
+	Private unoButton As Button
+	Private dueButton As Button
+	Private treButton As Button
+	Private unoLabel As Label
+	Private dueLabel As Label
+	Private treLabel As Label
+	Private ListIcons As CustomListView
+	Private unoEdit2 As Label
+	Private unoEdit3 As Label
+	Private dueEdit2 As Label
+	Private dueEdit3 As Label
+	Private treEdit2 As Label
+	Private treEdit3 As Label
+	
+	'Per Pannello Avvisi
+	Private lblAvviso As Label
+	Private ImageAvviso As ImageView
+	Private ProgressBarAvviso As ProgressBar
+	Private PanelAvvisoLoad As Panel
+	
+	'Per Pannello Zoom Immagine
+	Private ImmagineZoom As WebView
+End Sub
+#End Region
+
+Sub Activity_Create(FirstTime As Boolean)
+	Try
+		finishload = False
+		
+		'Per Ricerca
+		ime.Initialize("ime")
+		ime.AddHeightChangedEvent
+		
+		mode = Codici.ReadCustomSettings("settings", "style")
+		
+		If mode = "classic" Then NavDrawer.Initialize2("NavDrawer", Activity.Parent, NavDrawer.DefaultDrawerWidth, NavDrawer.GRAVITY_START)
+		
+		Activity.LoadLayout("Menu")
+		Codici.SetStatusBarColor(Colors.White, Activity)
+		
+		'Dopo aggiornamento del cambiamento delle impostazioni
+		If Codici.CheckRequisiti = False Then
+			If Codici.ReadCustomSettings("settings", "lchange") < Application.VersionCode Then Msgbox(Changelog.GetChanges(Codici.ReadCustomSettings("settings", "lchange")), "Ecco cosa è cambiato negli ultimi Aggiornamenti")
+			DeleteFolderRecursive(File.DirInternal)
+			Msgbox("Per poter applicare alcuni cambiamenti e' necessario ripristinare Cantone App Mobile. Clicca su OK per proseguire." & CRLF & "(Dopo dovrai riaprire l'Applicazione)", "Reset")
+			Activity.Finish
+			Return
+		End If
+		
+		avviata = True
+		
+		If mode = "classic" Then
+			DSBottomNavigationView1.RemoveView
+		Else
+			PanelOther.Height = PanelOther.Height - DSBottomNavigationView1.Height
+			PanelLoad.Height = PanelLoad.Height - DSBottomNavigationView1.Height
+			PanelDefault.Height = PanelDefault.Height - DSBottomNavigationView1.Height
+			CLVD.Base_Resize(PanelDefault.Width,PanelDefault.Height)
+			CLV1.Base_Resize(PanelLoad.Width,CLV1.AsView.Height - DSBottomNavigationView1.Height)
+		End If
+		
+		'Inizializza il Menu sotto
+		DSBottomNavigationView1.Menu.Add2(1, 1, "Home", xml.GetDrawable("ic_home_black_24dp")).Checked = True
+		DSBottomNavigationView1.Menu.Add2(2, 2, "News",xml.GetDrawable("baseline_school_black_24"))
+		DSBottomNavigationView1.Menu.Add2(3, 3, "Ricerca", xml.GetDrawable("baseline_search_black_24"))
+		DSBottomNavigationView1.Menu.Add2(4, 4, "Preferiti", xml.GetDrawable("ic_bookmark_black_24dp"))
+		DSBottomNavigationView1.Menu.Add2(5, 5, "Altro", xml.GetDrawable("baseline_explore_black_24"))
+		
+		'Inizializza il Menu a scelta delle News
+		ScegliElementi.Menu.Add2(1, 1, "Avvisi", xml.GetDrawable("baseline_notification_important_black_24"))
+		ScegliElementi.Menu.Add2(2, 2, "Circolari", xml.GetDrawable("baseline_description_black_24")).Checked = True
+		ScegliElementi.Menu.Add2(3, 3, "Notizie", xml.GetDrawable("baseline_receipt_black_24"))
+	    
+		If mode = "classic" Then Inizializza_Drawer
+        
+		PanelDefault.BringToFront
+		PanelDefault.SetVisibleAnimated(200, True)
+	    
+		Activity.Color = Colors.White
+		
+		'Controlla se si sono accettate le condizioni di licenza
+	    If Codici.ReadCustomSettings("settings", "autorized") = "" Then
+			StartActivity("MostraCondizioni")
+			Activity.Finish
+			Return
+		Else
+			'Imposta i Servizi
+		    If Notifiche_Cantone.servicerunning = False Then StartService(Notifiche_Cantone)
+		End If
+		
+		Dim latestaction As String = Starter.latestaction
+		Wait For (setdefault) Complete
+		
+		'Inizializza la SnackBar
+		snack.Initialize("Snack", Activity, "Caricamento in Corso ...", snack.DURATION_LONG)
+		
+		'Inizializza lo SlideShow
+		Sleep(0)
+		SlideShow.NumberOfImages = 10
+	    SlideShow.NextImage
+		If SlideTimer.IsInitialized = False Then
+			SlideTimer.Initialize("SlideTimer", 10000)
+			SlideTimer.Enabled = True
+		End If
+		
+		'Salva l'altezza del PanelNothing
+		PanelNothingHeight = PanelNothing2.AsView.Height
+		
+		'Controlla se è la Prima volta che si avvia il programma
+		If Codici.ReadCustomSettings("settings", "firsttime") = "true" Then
+		    Codici.FreezeOrientation
+			PanelNothing_ShowHide(True, "")
+			ScegliElementi.CheckedItem = 2
+		Else
+			'Imposta il Pannello Utente
+			If Codici.ReadCustomSettings("user", "picture") <> "" Then UserControl.SetBackgroundImage(LoadBitmap(File.DirAssets, Codici.ReadCustomSettings("user", "picture")))
+			If Codici.ReadCustomSettings("user", "gender") <> "female" Then
+				UserText.Text = "Benvenuto " & Codici.ReadCustomSettings("user", "name") & "."
+			Else
+				UserText.Text = "Benvenuta " & Codici.ReadCustomSettings("user", "name") & "."
+			End If
+		End If
+		
+		'Aggiorna Pannello di Aggiornamento informazioni
+		If SwipeHome.IsInitialized = False Then
+			Log("Inizializza SwipeHome")
+			SwipeHome.Initialize(CLVD, Me, "SwipeHome")
+			Dim PullToRefreshPanel As B4XView = xui.CreatePanel("")
+			PullToRefreshPanel.SetLayoutAnimated(0, 0, 0, 100%x, 70dip)
+			PullToRefreshPanel.LoadLayout("PullToRefreshHome")
+			SwipeHome.PullToRefreshPanel = PullToRefreshPanel
+			lblPullToRefreshHome.TextSize = Codici.AdattaTesto(lblPullToRefreshHome, "Ricarico le Informazioni ..." & Chr(0xF251))
+		End If
+		
+		'Verifica il Changelog
+	    If Codici.ReadCustomSettings("settings", "lchange") < Application.VersionCode Then
+			Dim changelogmsg As String = Changelog.GetChanges(Codici.ReadCustomSettings("settings", "lchange"))
+			If changelogmsg.Replace(" ", "") <> "" Then MsgboxAsync(changelogmsg, "Ecco cosa è cambiato negli ultimi Aggiornamenti")
+	    End If
+		Codici.WriteCustomSettings("settings", "lchange", Application.VersionCode)
+		
+		'Esegui l'azione di avvio impostata
+		Dim startaction As String = Codici.ReadCustomSettings("settings", "startaction")
+		If startaction = "notizie" Then gotoAction("notizie")
+		If startaction = "orario" Then gotoAction("orario")
+		
+		'Fai l'ultima azione compiuta
+		If latestaction <> "home" Then gotoAction(Starter.latestaction)
+		
+		'Cancella le notifiche
+		CancellaNotifiche
+		
+		finishload = True
+	Catch
+		Log("ERRORE GENERALE DURANTE IL CARICAMENTO DEL PROGRAMMA!")
+		Log(LastException)
+		MsgboxAsync("Si è verificato un errore durante l'avvio di Cantone APP! Contatta lo sviluppatore all'indirizzo e-mail luca.tartaglia01@gmail.com e specifica ciò che è accaduto", "Oops!")
+	End Try
+End Sub
+
+Sub Inizializza_Drawer
+	NavDrawer.InitDrawerToggle
+	ToolBar.InitMenuListener
+	NavDrawer.NavigationView.ItemTextColor = 0xFF757272
+	NavDrawer.NavigationView.LoadLayout("navheaderLayout.bal", NavDrawer.DefaultHeaderHeight + NavDrawer.DefaultHeaderHeight / 2)
+	NavDrawer.NavigationView.Menu.AddWithGroup2(1, 1, 1, "Home", xml.GetDrawable("ic_home_black_24dp")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(1, 7, 3, "Orario Scolastico", xml.GetDrawable("baseline_date_range_black_24")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(2, 21, 5, "Avvisi", xml.GetDrawable("baseline_notification_important_black_24")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(3, 22, 10, "Circolari", xml.GetDrawable("baseline_description_black_24")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(2, 23, 6, "Notizie", xml.GetDrawable("baseline_receipt_black_24")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(3, 3, 11, "Ricerca", xml.GetDrawable("baseline_search_black_24")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(1, 4, 2, "Preferiti", xml.GetDrawable("ic_bookmark_black_24dp")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(4, 5, 99, "Impostazioni", xml.GetDrawable("ic_settings_black_24dp")).Checkable = True
+	NavDrawer.NavigationView.Menu.AddWithGroup2(4, 6, 100, "Informazioni", xml.GetDrawable("ic_help_black_24dp")).Checkable = True
+	
+	NavDrawer.NavigationView.CheckedItem = 1
+End Sub
+
+
+#Region Pagina Home
+Sub CantoneLogo_Click
+	Try
+		SlideTimer.Enabled = False
+		Dim Vibrate As PhoneVibrate
+		Vibrate.Vibrate(25)
+		SlideShow.NextImage
+		SlideTimer.Enabled = True
+	Catch
+		SlideShow.NextImage
+		Log("Errore durante il Reset del Timer!")
+		Log(LastException)
+	End Try
+End Sub
+
+Sub SlideShow_GetImage (Index As Int) As ResumableSub
+	Try
+		Return xui.LoadBitmapResize(File.DirAssets, $"immagine${Index + 1}.png"$, _
+	        SlideShow.WindowBase.Width, SlideShow.WindowBase.Height, True)
+	Catch
+		Log("Errore, Immagine non trovata!")
+		Log(LastException)
+		
+		Return xui.LoadBitmapResize(File.DirAssets, $"immagine${Index}.png"$, _
+	        SlideShow.WindowBase.Width, SlideShow.WindowBase.Height, True)
+	End Try
+End Sub
+
+Sub SlideTimer_Tick
+	SlideShow.NextImage
+End Sub
+
+Sub setdefault() As ResumableSub
+	CurrentCLV = CLVD
+	PanelMenu.RemoveView
+	CLVD.Add(PanelMenu, "")
+	UpdateMenuIcons
+	If Starter.infunzione Then
+		Log("Il Servizio Starter era già in funzione! Bisogna chiuderlo...")
+		If Starter.inchiusura = False Then CallSub(Starter, "forzachiusura")
+        
+		Caricamento("Attendi un momento ...", True)
+		
+		Do While Starter.inchiusura
+			Wait For (CallSub3(Starter, "Sleepy", 501, Me)) Complete
+		Loop
+		
+		dlgdismiss
+	End If
+	
+	checkother(True)
+	
+	Return True
+End Sub
+
+Sub checkother(FirstTime As Boolean)
+	If TutorialPanel.Visible = False Then ShowTutorial
+	Dim su As StringUtils
+	Dim difference As Int = 0
+	
+	'Imposta il coso alla barra di sotto
+	DSBottomNavigationView1.Menu.GetItem(4).Title = "Altro"
+	DSBottomNavigationView1.Menu.GetItem(4).Icon = xml.GetDrawable("baseline_explore_black_24")
+	
+	'Aggiunta di Pannello Ultimi Eventi
+	If FirstTime Then
+		listaeventi.Initialize
+		PanelRecentEvents.RemoveView
+		CLVD.Add(PanelRecentEvents, "")
+		LoadEvents
+	Else
+		If reloadevents = True And LoadEventProgress.Visible = False Then LoadEvents
+	End If
+	
+	'Adesso Prova a Caricare l'Ultimo Avviso Salvato (se FirstTime)
+	If FirstTime Then LoadAvviso(False)
+	
+	'Aggiunta di Pannello Ultima Notizia
+	If File.Exists(File.DirInternal,"RecentNotice") Then
+		If PanelNotice.Visible = False Then
+			PanelNotice.RemoveView
+			CLVD.Add(PanelNotice,"")
+			PanelNotice.Visible = True
+			Codici.SetColorStateList(ReadMoreNotice, xui.Color_LightGray, ReadMoreNotice.TextColor)
+		End If
+		
+		Try
+			Dim ue As List = Regex.Split("\|", File.ReadString(File.DirInternal, "RecentNotice"))
+			NoticeTitle.Text = "Titolo mancante"
+			NoticeTitle.Text = ue.Get(1)
+			NoticeDescription.Text = ue.Get(3)
+		Catch
+			Log("Errore caricamento ultima Notizia pagina Home")
+			Log(LastException)
+			If NoticeTitle.Text = "Titolo mancante" Then
+				NoticeTitle.Text = "Errore caricamento Notizia"
+				NoticeDescription.Text = "Aggiorna la pagina per riprovare"
+			Else
+				NoticeDescription.Text = "Nessuna descrizione disponibile per questa notizia."
+			End If
+		End Try
+	End If
+	
+	'Adesso Prova a Caricare l'Ultimo Avviso Salvato (se non FirstTime)
+	If FirstTime = False Then LoadAvviso(True)
+	
+	'Aggiunta di Pannello Circolari Recenti
+	If RecentCirc.IsInitialized = False Then RecentCirc.initialize
+	If File.Exists(File.DirInternal,"recentcircs") Then
+		If CircolariPanel.Visible Then
+			Try
+				CLVD.RemoveAt(CLVD.GetItemFromView(ultimecircolari))
+			Catch
+				Log("Tentativo di Rimozione Ultime Circolari dalla Pagina Home fallito")
+			End Try
+			CircolariPanel.Visible = False
+		End If
+		If CircolariPanel.Visible = False Then
+			CircolariPanel.RemoveView
+		End If
+		
+		RecentCirc = File.ReadList(File.DirInternal, "recentcircs")
+		Try
+			If CircolariPanel.Visible = False Then
+				ultimecircolari = CircolariPanel
+				ultimecircolari.SetLayoutAnimated(0, 0, 0, CLVD.AsView.Width, CircolariPanel.Height)
+				CLVD.Add(ultimecircolari, "")
+			End If
+		Catch
+			Log("Errore aggiunta pannello ultimecircolari")
+			Log(LastException)
+		End Try
+		Try
+			RecentCirc1.Text = Chr(0xF192) & " " & RecentCirc.Get(0)
+			RecentCirc2.Text = Chr(0xF192) & " " & RecentCirc.Get(1)
+			RecentCirc3.Text = Chr(0xF192) & " " & RecentCirc.Get(2)
+			CircolariPanel.Visible = True
+			
+			'Adesso cercheremo di adattarle
+			Dim su As StringUtils
+			Dim PanelPrima As Panel = RecentCirc1.Parent
+			Dim diff As Int = 0
+			Dim correct1 As Int = su.MeasureMultilineTextHeight(RecentCirc1, RecentCirc1.Text)
+			Dim correct2 As Int = su.MeasureMultilineTextHeight(RecentCirc2, RecentCirc2.Text)
+			Dim correct3 As Int = su.MeasureMultilineTextHeight(RecentCirc3, RecentCirc3.Text)
+			
+			If correct1 > RecentCirc1.Height Then
+				diff = diff + (correct1 - RecentCirc1.Height)
+				RecentCirc1.Height = correct1
+			End If
+			RecentCirc2.Top = RecentCirc1.Height + RecentCirc1.Top + 5
+			
+			If correct2 > RecentCirc2.Height Then
+				diff = diff + (correct2 - RecentCirc2.Height)
+				RecentCirc2.Height = correct2
+			End If
+			RecentCirc3.Top = RecentCirc2.Height + RecentCirc2.Top + 5
+			
+			If correct3 > RecentCirc3.Height Then
+				diff = diff + (correct3 - RecentCirc3.Height)
+				RecentCirc3.Height = correct3
+			End If
+			
+			CircolariPanel.Height = diff + CircolariPanel.Height
+			PanelPrima.Height = diff + PanelPrima.height
+			CLVD.ResizeItem(CLVD.GetItemFromView(ultimecircolari), CircolariPanel.Height)
+		Catch
+			Log("Errore Lettura Testo Circolari Recenti!")
+			CLVD.RemoveAt(CLVD.Size - 1)
+			CircolariPanel.Visible = False
+		End Try
+	End If
+	
+	If errortype = "vaievento" Then
+		Try
+			Sleep(1)
+			CLVD.JumpToItem(1 + difference)
+		Catch
+			Log(LastException)
+			Log("Errore durante lo Scrolling al Pannello Eventi")
+		End Try
+		
+	    errortype = ""
+	End If
+	If PanelNothing.Visible = True Then PanelNothing_ShowHide(True, "")
+	
+	If FirstTime Then
+		Dim ad As AnimationData
+		ad.CLV = CLVD
+		ad.temposuccessivo = 250
+		
+		Wait For (CallSub3(Starter, "AnimazioneCLV", ad, Me)) Complete
+	End If
+End Sub
+
+Sub LoadAvviso(onlyload As Boolean)
+	If onlyload = False Then
+		Try
+			CLVD.RemoveAt(CLVD.GetItemFromView(ultimoavviso))
+		Catch
+			Log("Tentativo di rimozione del pannello avviso fallito, probabilmente non c'era quando ci ho provato...")
+		End Try
+		ultimoavviso = CreateAvviso(CLVD.AsView.Width, "loading", "", "", "")
+		CLVD.Add(ultimoavviso,"")
+		
+		Wait For(Scarica(veryurl & "avvisi?format=feed&type=rss&start=", "string", "", 8000, False)) Complete (Result As String)
+		
+		Try
+			If Result <> "" Then
+				Dim titolo As List = Regex.Split("<title>", Result)
+				Dim titolo2 As List = Regex.Split("</title>", titolo.get(1 + 1))
+				Dim temptit As String = titolo2.Get(0)
+				temptit = temptit.Replace("&quot;","""")
+				Dim data1 As List = Regex.Split("<pubDate>", Result)
+				Dim data2 As List = Regex.Split("\+", data1.get(1))
+				Dim description1 As List = Regex.Split("<description>", Result)
+				Dim description2 As List = Regex.Split("</description>", description1.get(1 + 1))
+				
+				'Aggiunge Cose al Pannello Ultimo Avviso
+				Try
+					Dim listtemp As List
+					If listtemp.IsInitialized = False Then listtemp.Initialize
+					listtemp.AddAll(Array As String(temptit, Codici.TraduciDataRSS(data2.Get(0)), Codici.RimuoviACapo(Codici.OttieniDescrizione(description2.Get(0))), Codici.OttieniImmagine(description2.Get(0))))
+					File.WriteList(File.DirInternal, "ultimoavviso", listtemp)
+					listtemp.Clear
+				Catch
+					Log(LastException)
+					Log("Errore Scrittura Ultimo Avviso Caricato")
+				End Try
+			End If
+		Catch
+			Log("Errore fatale durante il Caricamento del Pannello Avviso (Online)")
+			Log(LastException)
+		End Try
+	End If
+	
+	If File.Exists(File.DirInternal,"ultimoavviso") Then
+		Dim lettura As List = File.ReadList(File.DirInternal,"ultimoavviso")
+		Dim ueo As Boolean = True
+		Try
+			If Codici.ReadCustomSettings("latests", "avviso") = lettura.Get(0) Then
+				Try
+					ueo = False
+					CLVD.RemoveAt(CLVD.GetItemFromView(ultimoavviso))
+				Catch
+					Log("Tentativo di Rimozione Ultimo Avviso dalla Pagina Home fallito")
+				End Try
+			End If
+			
+			Dim backavviso As Int = CLVD.Size - 1
+			If ueo Then backavviso = CLVD.GetItemFromView(ultimoavviso)
+			
+			ultimoavviso = CreateAvviso(CLVD.AsView.Width, Chr(0xF06A) & " AVVISO" & CRLF & lettura.get(0), lettura.Get(1), lettura.Get(2), lettura.Get(3))
+			
+			If ueo Then
+				CLVD.ReplaceAt(backavviso, ultimoavviso, ultimoavviso.Height, "")
+				Log("Sostituito Pannello Avviso")
+			Else
+				CLVD.Add(ultimoavviso, "")
+				Log("Aggiunto Pannello Avviso")
+			End If
+			
+			Codici.WriteCustomSettings("latests", "avviso", lettura.Get(0))
+		Catch
+			Log("Errore Caricamento Ultimo Avviso")
+			Log(LastException)
+		End Try
+	End If
+End Sub
+
+Sub LoadEvents
+	Try
+		Log("Carico gli ultimi Eventi della Scuola ...")
+		LoadEventProgress.Left = (PanelRecentEvents2.Width / 2) - (LoadEventProgress.Width / 2)
+		LoadEventProgress.Top = (PanelRecentEvents2.Height / 2) - (LoadEventProgress.Height / 3)
+		reloadevents = False
+		If PC.IsInitialized = False Then PC.Initialize
+		
+		'Imposta il Container
+		PanelRecentEvents2.PageContainer = PC
+		
+		'Resetta il tutto
+		If listaeventi.Size > 0 Then
+			PC.Pages.Clear
+			PC.Titles.Clear
+			listaeventi.Clear
+		End If
+		
+		'Imposta la Pagina di Caricamento
+		PC.AddPageAt(CreateEvent("", "", "", "", "", "loading", 0), "Caricamento", 0)
+		PanelRecentEvents2.CurrentPage = 0
+		Dim loadmode As Boolean = True
+		LoadEventProgress.Visible = True
+		
+		EventTabs.SetViewPager(PanelRecentEvents2)
+		
+		Wait For(Scarica(veryurl & "eventi/next-30/range.listevents/-", "string", "", 8000, False)) Complete (Result As String)
+		If Result <> "" Then
+			Dim contenuto As List = Regex.Split("<td class=""ev_td_left"">", Result)
+			For i = 0 To contenuto.Size - 2
+				Dim content As String = contenuto.Get(i + 1)
+				Dim bah As List = Regex.Split("<li class='ev_td_li'", content)
+				For a = 0 To bah.Size - 2
+					Dim contenuto2 As List = Regex.Split("<div>", content.Replace("&nbsp;", ""))
+					Dim contenuto3 As List = Regex.Split("<br/>", contenuto2.Get(1 + a))
+					Dim titolo As List = Regex.Split("<a class=""ev_link_row""", content)
+					Dim titolo2 As List = Regex.Split("</a>", titolo.Get(1 + a))
+					Dim temptit As String = Codici.RemoveTags("<" & titolo2.Get(0)).Trim
+					Dim linko As List = Regex.Split("<a class=""ev_link_row"" href=""", content)
+					Dim linko2 As List = Regex.Split(""" ", linko.Get(1 + a))
+					Dim linktit As String = linko2.Get(0)
+					linktit = linktit.Replace("/web/eventi/", veryurl & "eventi/")
+					Dim data As List = Regex.Split("</td>", content)
+					
+					Wait For(Scarica(linktit, "string", "", 6000, False)) Complete (Result As String)
+					If Result <> "" Then
+						Dim contenutopage As List = Regex.Split("<div class=""jev_evdt_desc"">", Result)
+						Dim descrizione As List = Regex.Split("</div>", contenutopage.Get(1))
+						Dim descrizione2 As String = Codici.RimuoviACapo(Codici.RemoveTags(descrizione.Get(0)).Trim.Replace("  ", " ").Replace("   ", ". "))
+						Dim luogo As List = Regex.Split("<div class=""jev_evdt_location"">", contenutopage.Get(1))
+						Dim luogo2 As List = Regex.Split("</div>", luogo.Get(1))
+						Dim luogo3 As String = Codici.RimuoviACapo(Codici.RemoveTags(luogo2.Get(0)).Trim.Replace("Luogo", ""))
+						Dim categoria As List = Regex.Split("Categoria evento: ", contenutopage.Get(1))
+						Dim categoria2 As List = Regex.Split("</div>", categoria.Get(1))
+						Dim categoria3 As String = Codici.RimuoviACapo(Codici.RemoveTags(categoria2.Get(0)).Trim)
+							
+						If descrizione2.Replace(" ", "") = "" Then descrizione2 = "Nessuna Descrizione"
+						If luogo3.Replace(" ", "") = "" Then luogo3 = "Non specificato"
+					Else
+						Dim descrizione2 As String = "Errore Scaricamento Contenuto!"
+						Dim luogo3 As String = "Errore!"
+						Dim categoria3 As String = ""
+					End If
+					
+					'Aggiungi il Pannello Evento
+					Dim daagg As String = temptit & "|" & contenuto3.Get(0) & "|" & descrizione2 & "|" & Codici.RemoveTags(data.Get(0)) & "|" & luogo3 & "|" & categoria3
+					If listaeventi.IndexOf(daagg) = -1 Then
+						listaeventi.Add(daagg)
+						If loadmode Then
+							PC.DeletePage(0)
+							PC.AddPageAt(CreateEvent(temptit, contenuto3.Get(0), descrizione2, luogo3, categoria3, "set", listaeventi.Size), Codici.RemoveTags(data.Get(0)), 0)
+							loadmode = False
+						Else
+							PC.AddPage(CreateEvent(temptit, contenuto3.Get(0), descrizione2, luogo3, categoria3, "set", listaeventi.Size), Codici.RemoveTags(data.Get(0)))
+						End If
+					End If
+					
+					LoadEventProgress.Left = PanelRecentEvents2.Width - LoadEventProgress.Width
+					LoadEventProgress.Top = PanelRecentEvents2.Height - LoadEventProgress.Height
+				Next
+			Next
+			
+			'Scrive il tutto su un File
+			File.WriteList(File.DirInternal, "events", listaeventi)
+			
+			'Crea un File ultimi eventi
+			Dim ultimieventi As List
+			If ultimieventi.IsInitialized = False Then ultimieventi.Initialize
+			For i = 0 To listaeventi.Size - 1
+				Dim dividi As List = Regex.Split("\|", listaeventi.Get(i))
+				ultimieventi.Add(dividi.Get(0))
+			Next
+			File.WriteList(File.DirInternal, "ultimieventi", ultimieventi)
+			
+		Else
+			'Qui se non riesce a scaricare per errore Download...
+			If File.Exists(File.DirInternal, "events") Then
+				'Se il file esiste, allora carica Offline
+				listaeventi = File.ReadList(File.DirInternal, "events")
+				If listaeventi.Size > 0 Then
+					Dim contaggio As Int = 1
+					For e = 0 To listaeventi.Size - 1
+						Try
+							Dim dividi As List = Regex.Split("\|", listaeventi.Get(e))
+							Dim evento As B4XView = CreateEvent(dividi.Get(0), dividi.Get(1), dividi.Get(2), dividi.Get(4), dividi.Get(5), "set", contaggio)
+							PC.AddPage(evento, dividi.Get(3))
+							contaggio = contaggio + 1
+						Catch
+							Log("C'è stato un errore nella lettura degli eventi offline")
+						End Try
+					Next
+				End If
+			End If
+			
+			If loadmode Then
+				PC.DeletePage(PanelRecentEvents2.CurrentPage)
+				loadmode = False
+			End If
+			'Se va in errore
+			If PC.Count = 0 Then PC.AddPage(CreateEvent("", "", "", "", "", "error",0), "Errore")
+		End If
+		
+		If loadmode Then
+			PC.DeletePage(PanelRecentEvents2.CurrentPage)
+			loadmode = False
+		End If
+		
+		'Se non c'è nessun evento
+		If PC.Count = 0 Then PC.AddPage(CreateEvent("", "", "", "", "", "none",0), "Nessun Evento")
+		LoadEventProgress.Visible = False
+		Log("Ultimi eventi caricati")
+	Catch
+		Log("C'è stato un errore fatale durante il caricamento degli eventi!")
+		Log(LastException)
+	End Try
+End Sub
+
+Private Sub CreateEvent(Titolo As String, Data As String, Descrizione As String, Luogo As String, categoria As String, modalita As String, Number As Int) As Panel
+	Dim p As B4XView = xui.CreatePanel("")
+	p.SetLayoutAnimated(0, 0, 0, PanelRecentEvents2.Width, PanelRecentEvents2.Height)
+	
+	If modalita = "set" Then
+		p.LoadLayout("CardEvento")
+	Else
+		p.LoadLayout("CardEvento2")
+	End If
+	
+	Select modalita
+		Case "set"
+			If categoria = "Scuola" Then IconaEvento.Text = Chr(0xE88A)
+			If categoria = "Docenti" Then IconaEvento.Text = Chr(0xE85E)
+			If categoria = "Studenti" Then IconaEvento.Text = Chr(0xE865)
+			
+			TitoloEvento.Text = Titolo
+			DataEvento.text = Data
+			DescrizioneEvento.Text = Descrizione
+			NumeroEvento.Text = categoria & " #" & Number
+			LuogoEvento.Text = LuogoEvento.Text & Luogo
+			Dim su As StringUtils
+			If su.MeasureMultilineTextHeight(DescrizioneEvento, DescrizioneEvento.Text) > DescrizioneEvento.Height Then
+				ReadMoreEvent.Visible = True
+				Codici.SetColorStateList(ReadMoreEvent, xui.Color_LightGray, ReadMoreEvent.TextColor)
+			End If
+			
+			TitoloEvento.TextSize = Codici.AdattaTesto(TitoloEvento, TitoloEvento.Text)
+			LuogoEvento.TextSize = Codici.AdattaTesto(LuogoEvento, LuogoEvento.Text)
+			NumeroEvento.TextSize = Codici.AdattaTesto(NumeroEvento, NumeroEvento.Text)
+		Case "loading"
+			DescrizioneEvento.Text = "Scarico gli eventi ..."
+			TitoloEvento.Text = ""
+		Case "error"
+			DescrizioneEvento.Text = "C'è stato un errore"
+			TitoloEvento.Text = Chr(0xF273)
+		Case "none"
+			DescrizioneEvento.Text = "Nessun Evento programmato!"
+			TitoloEvento.Text = Chr(0xF274)
+	End Select
+	
+	Return p
+End Sub
+
+Sub DescrizioneEvento_Click
+	Try
+		Dim dividi As List = Regex.Split("\|", listaeventi.Get(PanelRecentEvents2.CurrentPage))
+		MsgboxAsync(dividi.Get(1) & CRLF & "Luogo Evento: " & dividi.Get(4) & CRLF & CRLF & dividi.Get(2), dividi.Get(0))
+	Catch
+		If LoadEventProgress.Visible Then 
+			snackshow("Attendi il Caricamento!", False)
+		Else If TitoloEvento.Text = Chr(0xF274) Then
+			Log(LastException)
+			snackshow("Si è verificato un errore durante il Caricamento dell'Evento!", True)
+		End If
+	End Try
+End Sub
+
+Sub Notice_Click
+	Try
+		Dim sciao As String = File.ReadString(File.DirInternal, "RecentNotice")
+		Dim ue As List = Regex.Split("\|", sciao)
+		Visualizzas(ue.Get(0), ue.Get(1), sciao)
+	Catch
+		Log(LastException)
+		snackshow("Si è verificato un errore durante l'apertura della notizia", False)
+	End Try
+End Sub
+
+Sub CircolariPanel2_Click
+	ScegliElementi.CheckedItem = 2
+	DSBottomNavigationView1.CheckedItem = 2
+End Sub
+
+Sub PanelAvviso_Click
+	If recentview = "home" Then
+		ScegliElementi.CheckedItem = 1
+		DSBottomNavigationView1.CheckedItem = 2
+	End If
+End Sub
+#End Region
+
+Sub Activity_KeyPress (KeyCode As Int) As Boolean
+	If KeyCode = KeyCodes.KEYCODE_BACK Then
+			If mode = "classic" Then
+				If NavDrawer.IsDrawerOpen2(NavDrawer.GRAVITY_START) Or NavDrawer.IsDrawerOpen2(NavDrawer.GRAVITY_END) Then
+				    Log("Chiudi il Drawer quando clicchi il pulsante indietro")
+					NavDrawer.CloseDrawers
+					Return True
+				End If
+			End If
+			
+		If Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadinfos Then
+			snackshow("Attendi il caricamento ...", True)
+			Return True
+		End If
+		
+		If PanelNothing.Visible = True Then
+			PanelNothing_ShowHide(False, "")
+			Return True
+		End If
+			
+		If numeroselezionato <> 1 Then
+			DSBottomNavigationView1.CheckedItem = 1
+			Return True
+		End If
+	End If
+	
+	Return False
+End Sub
+
+#Region Toolbar
+Sub Toolbar_NavigationItemClick
+	If NavDrawer.IsDrawerOpen Then
+		NavDrawer.CloseDrawer
+	Else
+		If PanelNothing.Visible = False Then NavDrawer.OpenDrawer
+	End If
+End Sub
+
+Sub SwipeHome_RefreshRequested
+	lblPullToRefreshHome.Text = "Ricarico le Informazioni ..." & Chr(0xF251)
+	
+	ProgressBarHome.Visible = True
+	numeroselezionato2 = 0
+	ScegliElementi.CheckedItem = 2
+	reloadevents = True
+	reloadinfos = True
+End Sub
+
+Sub SwipeHomeOK
+	lblPullToRefreshHome.Text = "Scorri per Aggiornare " & Chr(0xF250)
+	
+	reloadinfos = False
+	ProgressBarHome.Visible = False
+	SwipeHome.RefreshCompleted
+End Sub
+#End Region
+
+
+'Cambia Schermo
+Sub NavDrawer_NavigationItemSelected (MenuItem As ACMenuItem, DrawerGravity As Int)
+	Dim Elemento As Int = MenuItem.Id
+	
+	NavDrawer.CloseDrawer2(DrawerGravity)
+	TimmyPanel.Visible = True
+	Wait For (CallSub3(Starter, "Sleepy", 220, Me)) Complete
+	TimmyPanel.Visible = False
+	
+	Select Elemento
+		Case 7
+			OrariButton_Click
+			Elemento = -1
+		Case 6
+			ViewInfo_Click
+			Elemento = -1
+		Case 5
+			SettingButton_Click
+			Elemento = -1
+		Case 21
+			notop = True
+			ScegliElementi.CheckedItem = 1
+			Elemento = 2
+		Case 22
+			notop = True
+			ScegliElementi.CheckedItem = 2
+			Elemento = 2
+		Case 23
+			notop = True
+			ScegliElementi.CheckedItem = 3
+			Elemento = 2
+	End Select
+	
+	If Elemento > 0 Then
+		If SeCambio = False Then
+			Try
+				'Prova a selezionare quello che c'era prima
+				Elemento = numeroselezionato
+				If DSBottomNavigationView1.Menu.GetItem(numeroselezionato - 1).Title = "Impostazioni" Then Elemento = 5
+				If DSBottomNavigationView1.Menu.GetItem(numeroselezionato - 1).Title = "Informazioni" Then Elemento = 6
+				If DSBottomNavigationView1.Menu.GetItem(numeroselezionato - 1).Title = "Orario" Then Elemento = 7
+				If numeroselezionato2 = 3 And numeroselezionato = 2 Then Elemento = 23
+				If numeroselezionato2 = 2 And numeroselezionato = 2 Then Elemento = 22
+				If numeroselezionato2 = 1 And numeroselezionato = 2 Then Elemento = 21
+				
+				NavDrawer.NavigationView.CheckedItem = Elemento
+			Catch
+				Log("C'è stato un problema durante il cambiamento dell'elemento nel Menù laterale")
+			End Try
+			Return
+		End If
+		
+		DSBottomNavigationView1.CheckedItem = Elemento
+	End If
+End Sub
+
+Sub SeCambio() As Boolean
+	If reloadinfos Or Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadmode Or (PanelNothing.Visible And primavolta = False) Then
+		If PanelNothing.Visible = False Then snackshow("Attendi un momento ...", False)
+		Return False
+	End If
+	
+	Return True
+End Sub
+
+Sub DSBottomNavigationView1_NavigationItemSelected(MenuItem As ACMenuItem)
+	Log("Menu selezionato: " & MenuItem.Title)
+	If MenuItem.Id = numeroselezionato Then	Return
+	If SeCambio = False Then
+		Try
+			DSBottomNavigationView1.CheckedItem = numeroselezionato
+		Catch
+			Log("ignora quest'errore, dipende dal tentativo di annullamente di selezione al menù")
+		End Try
+		Return
+	End If
+	numeroselezionato = MenuItem.id
+	TimmyPanel.Visible = False
+	PanelDefault.Visible = False
+	PanelOther.Visible = False
+	PanelLoad.Visible = False
+	Dim Elemento As Int = MenuItem.Id
+	
+	If mode = "modern" Then
+		Wait For (CallSub3(Starter, "Sleepy", 150, Me)) Complete
+	End If
+		
+	If Not(recentview = "") Then
+		PanelOther.RemoveAllViews
+		recentview = ""
+	End If
+	
+	ToolBar.Menu.clear
+	
+	Select MenuItem.Id
+		Case 1
+			Starter.latestaction = "home"
+			recentview = "home"
+			PanelDefault.Visible = True
+			PanelDefault.SetVisibleAnimated(0, False)
+			PanelDefault.BringToFront
+			PanelDefault.SetVisibleAnimated(200, True)
+			Activity.Title = "Menù Principale"
+			CurrentCLV = CLVD
+            
+			checkother(False)
+		Case 2
+			recentview = "school"
+			PanelLoad.Visible = True
+			PanelLoad.SetVisibleAnimated(0, False)
+			PanelLoad.BringToFront
+			PanelLoad.SetVisibleAnimated(200, True)
+			
+			notop = True
+			ScegliElementi.CheckedItem = numeroselezionato2
+		Case 3
+			Starter.latestaction = "ricerca"
+			recentview = "Search"
+			PanelOther.Visible = True
+			PanelOther.SetVisibleAnimated(0, False)
+			PanelOther.BringToFront
+			PanelOther.SetVisibleAnimated(200, True)
+			Activity.Title = "Ricerca Circolari"
+			PanelOther.LoadLayout("Ricerca")
+			CurrentCLV = CLV1
+			
+			'Adatta
+			Dim boh As Panel = SearchCircolari.Parent
+			Dim su As StringUtils
+			Dim diff As Int = (su.MeasureMultilineTextHeight(SearchCircolari, SearchCircolari.Text) - SearchCircolari.Height) + 20dip
+			boh.Height = boh.Height + diff
+			SearchView1.mBase.Top = boh.Top + boh.height
+			SearchCircolari.Height = boh.Height
+			SearchNotizie.Height = boh.Height
+			Dim hola As Int = 0
+			If mode = "classic" Then hola = DSBottomNavigationView1.Height
+			SearchView1.mBase.Height = 100%y - (boh.Height * 1.8) - SearchView1.et.Height + hola
+			SearchView1.maxHeight = SearchView1.mBase.Height
+			
+		    Ricerca(latestsearchrem)
+		Case 4
+			Starter.latestaction = "preferiti"
+			recentview = "Favorites"
+			PanelOther.Visible = True
+			PanelOther.SetVisibleAnimated(0, False)
+			PanelOther.BringToFront
+			PanelOther.SetVisibleAnimated(200, True)
+			Activity.Title = "Gestione Preferiti"
+			PanelOther.LoadLayout("Favorites")
+			CurrentCLV = CLV2
+			mostra_preferiti
+		Case 5
+			PanelOther.Visible = True
+			PanelOther.SetVisibleAnimated(0, False)
+			PanelOther.BringToFront
+			PanelOther.SetVisibleAnimated(200, True)
+			Select DSBottomNavigationView1.Menu.GetItem(MenuItem.Id - 1).Title
+				Case "Impostazioni"
+					Starter.latestaction = "impostazioni"
+			        Elemento = 5
+					recentview = "Settings"
+					Activity.Title = "Impostazioni"
+					PanelOther.LoadLayout("Settings")
+					CurrentCLV = CLV3
+					SetSettings
+				Case "Informazioni"
+					Starter.latestaction = "informazioni"
+					Elemento = 6
+					recentview = "Infos"
+					Activity.Title = "Informazioni"
+					PanelOther.LoadLayout("Infos")
+					CurrentCLV = CLV4
+					SetInfos
+				Case "Orario"
+					Starter.latestaction = "orario"
+					Elemento = 7
+					recentview = "orario"
+					Activity.Title = "Orario Scolastico"
+					PanelOther.LoadLayout("Orario")
+					CurrentCLV = CLV5
+					SetOrari
+				Case "Altro"
+					Starter.latestaction = "scegli"
+					Elemento = 7
+					recentview = "Altro"
+					Activity.Title = "Scegli"
+					PanelOther.LoadLayout("Scegli")
+					'CurrentCLV = CLV4
+			End Select
+		Case Else
+			RecreateActivity
+	End Select
+	
+	Try
+		If mode = "classic" Then NavDrawer.NavigationView.CheckedItem = Elemento
+	Catch
+		Log(LastException)
+		Log("Ho provato a cambiare l'elemento in NavDrawer, ma qualcosa è andato storto ..")
+	End Try
+	
+	ToolBar.Title = Activity.Title
+End Sub
+'Fine Cambia Schermo
+
+Sub RecreateActivity
+	Log("Ricreazione Attività")
+	Activity_Pause(True)
+	Dim JavaObject1 As JavaObject
+	JavaObject1.InitializeContext
+	JavaObject1.RunMethod("NativeRecreateActivity", Null)
+End Sub
+
+#If JAVA
+public void NativeRecreateActivity(){
+    this.recreate();
+}
+#End If
+
+Sub snackshow(testo As String,LongTime As Boolean)
+	Try
+		snack.Duration = snack.DURATION_SHORT
+		If LongTime = True Then snack.Duration = snack.DURATION_LONG
+	Catch
+		Log(LastException)
+		Log("Errore durante l'impostazione della durata della snackbar")
+	End Try
+	Try
+		snack.Text = testo
+		snack.show
+		Log(testo)
+	Catch
+		Log(LastException)
+		Log("Errore durante l'avvio della snackbar")
+	End Try
+End Sub
+
+Sub Activity_Resume
+	'Controlla se l'App si è bloccata
+	If avviata = False And finishload = False Then
+		RecreateActivity
+		Return
+	End If
+	
+	Do While finishload = False
+		Wait For (CallSub3(Starter, "Sleepy", 500, Me)) Complete
+	Loop
+	
+	'Controlla se c'era un Dialogo
+	If latestdialog <> "" Then Caricamento(latestdialog, True)
+	
+	'Controlla gli Errori dall'Activity Visualizza
+	ErroreGenerico
+	
+	'Aggiorna la lista dei Preferiti se si sta sui Preferiti
+	If recentview = "Favorites" Then
+		CLV2.Clear
+		mostra_preferiti
+	End If
+	
+	'Controlla se la Circolare Selezionata è stata aggiunta/rimossa dai Preferiti o Visualizzata
+	If recentview = "school" Or recentview = "Favorites" Or recentview = "search" Then Reloadselected
+	
+	'Controlla l'intent
+	If Notifiche_Cantone.startingintento = False Then ControllaNotifica
+	
+	'Riabilita il Timer
+	If SlideTimer.IsInitialized Then SlideTimer.Enabled = True
+End Sub
+
+Sub ControllaNotifica
+	Try
+		Dim in As Intent = Activity.GetStartingIntent
+		If in.IsInitialized Then
+			If in.HasExtra("Notification_Tag") Then
+				Dim intento As String = in.GetExtra("Notification_Tag")
+				CancellaNotifiche
+				Notifiche_Cantone.startingintento = True
+				If intento <> "eventinotifica" Then ResettaCircolari
+				gotoAction(intento)
+			End If
+		End If
+	Catch
+		Log(LastException)
+		Log("Errore controllo Intent per Notifica")
+	End Try
+End Sub
+
+Sub CancellaNotifiche
+	Dim n As Notification
+	n.Cancel(1)
+	n.Cancel(2)
+	n.Cancel(3)
+	n.Cancel(4)
+End Sub
+
+Sub Reloadselected
+	Try
+		If selected < 0 Or ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Avvisi" Then Return
+		If indirizzi.IsInitialized = False Then Return
+		If File.Exists(File.DirInternal,"favourites") = True Then
+			Dim strLinea As List = File.ReadList(File.DirInternal,"favourites")
+			Dim dividi As List = Regex.Split("\|", indirizzi.Get(selected))
+			Dim p As Panel = CLV1.GetPanel(selected)
+			CLV1.RemoveAt(selected)
+			p.RemoveView
+			Dim descr As String = ""
+			If dividi.Size > 3 Then descr = dividi.Get(3)
+			CLV1.InsertAt(selected, CreateItem(CLV1.AsView.Width, dividi.get(1),dividi.Get(2), descr), "")
+				    
+			For line = 0 To strLinea.Size - 1
+				If strLinea.Get(line) = indirizzi.Get(selected) Then
+					lblAction2.Text = "Rimuovi Preferito " & Chr(0xF02E)
+				End If
+			Next
+	     Else
+			Dim dividi As List = Regex.Split("\|", indirizzi.Get(selected))
+			Dim p As Panel = CLV1.GetPanel(selected)
+			CLV1.RemoveAt(selected)
+			p.RemoveView
+			Dim descr As String = ""
+			If dividi.Size > 3 Then descr = dividi.Get(3)
+			CLV1.InsertAt(selected, CreateItem(CLV1.AsView.Width, dividi.get(1),dividi.Get(2), descr), "")
+		End If
+	Catch
+		Log(LastException)
+		Log("Errore Caricamento Circolare Visualizzata")
+	End Try
+End Sub
+
+
+Sub Activity_Pause (UserClosed As Boolean)
+	SlideTimer.Enabled = False
+	
+	If UserClosed = True Then
+		Starter.latestaction = "home"
+		ChiudiTutto
+	End If
+End Sub
+
+Sub ChiudiTutto
+	If Starter.inchiusura = False Then CallSub(Starter, "forzachiusura")
+	
+	latestdialog = ""
+	page = 0
+	pagenotizia = 0
+	If listaeventi.IsInitialized Then listaeventi.Clear
+	If indirizzi.IsInitialized = True Then indirizzi.Clear
+	Try
+		If PC.IsInitialized Then PC.Pages.Clear
+	Catch
+		Log("Errore pulizia PageContainer durante la chiusura")
+	End Try
+	Try
+		PanelRecentEvents2.RemoveView
+	Catch
+		Log("Errore pulizia PanelRecentEvents2 durante la chiusura")
+	End Try
+	got = False
+	Try
+		CLV1.Clear
+	Catch
+		Log("Errore pulizia CLV1 durante la chiusura")
+	End Try
+	Try
+		PanelLoad.RemoveAllViews
+	Catch
+		Log("Errore pulizia PanelLoad durante la chiusura")
+	End Try
+End Sub
+
+#Region Caricamento Circolari
+Sub ScegliElementi_NavigationItemSelected(MenuItem As ACMenuItem)
+	selectitem(MenuItem.Id)
+End Sub
+
+Sub ResettaCircolari
+	CLV1.Clear
+	If indirizzi.IsInitialized Then indirizzi.Clear
+	pagenotizia = 0
+	page = 0
+	got = False
+	reloadfav = False
+End Sub
+
+Sub selectitem(Id As Int)
+	Try
+		If reloadmode Then
+			snackshow("Aspetta, sto ricaricando!", False)
+			Try
+				ScegliElementi.CheckedItem = numeroselezionato2
+			Catch
+				Log("ignora quest'errore, dipende dal tentativo di annullamente di selezione al menù piccolo durante il reload")
+			End Try
+			Return
+		End If
+		
+		Log("Elemento Scuola selezionato: " & ScegliElementi.Menu.GetItem(Id - 1).Title)
+
+		If Id <> numeroselezionato2 Then
+			ResettaCircolari
+		Else
+			If CLV1.Size > 0 And notop = False Then
+				CLV1.ScrollToItem(0)
+				Return
+			End If
+		End If
+		
+		numeroselezionato2 = Id
+		
+		If mode = "classic" Then NavDrawer.NavigationView.CheckedItem = 20 + Id
+		
+		Select Id
+			Case 1
+				Activity.Title = "Avvisi"
+				If reloadinfos = False Then Starter.latestaction = "avvisi"
+
+				If got = False Then
+					got = True
+				Else
+					Reloadselected
+					Exit
+				End If
+				
+				url = veryurl & "avvisi?format=feed&type=rss&start="
+				get_elenco_circolari(False, 30, False)
+			Case 2
+				Activity.Title = "Circolari"
+				If reloadinfos = False Then Starter.latestaction = "circolari"
+
+				If got = False Then
+					got = True
+				Else
+					Reloadselected
+					Exit
+				End If
+				
+				url = veryurl & "circolari?format=feed&type=rss&start="
+				latestsearchrem = "circolari"
+				get_elenco_circolari(False, 30, False)
+			Case 3
+				Activity.Title = "Notizie"
+				If reloadinfos = False Then Starter.latestaction = "notizie"
+				
+				If got = False Then
+					got = True
+				Else
+					Reloadselected
+					Exit
+				End If
+				
+				url = veryurl & "?format=feed&type=rss&start="
+				latestsearchrem = "notizie"
+				get_elenco_circolari(False, 16, False)
+		End Select
+	    
+		notop = False
+		If Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadinfos Then Activity.Title = "Attendi ..."
+		ToolBar.Title = Activity.Title
+		lblPullToRefresh.Text = "Ricarica " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title
+	Catch
+		snackshow("C'è stato un errore durante il Caricamento degli Articoli!", True)
+		Log(LastException)
+	End Try
+End Sub
+
+Sub Caricamento(Testo As String, Forza As Boolean)
+	Try
+		dlgdismiss
+		ProgressDialogShow2(Testo, Not(Forza))
+		If Forza = True Then latestdialog = Testo
+	Catch
+		Log(LastException)
+	End Try
+End Sub
+
+Sub dlgdismiss
+	Try
+		ProgressDialogHide
+		latestdialog = ""
+	Catch
+		Log("Ignora questo errore, riguarda il Dialog del Caricamento")
+	End Try
+End Sub
+
+Private Sub get_elenco_circolari(silenzioso As Boolean, numeroarticoli As Int, forcenoreload As Boolean)
+	Log("Ottieni Articoli Chiamato: | numeroarticoli " & numeroarticoli & " | Valore page " & page & " | Valore pagenotizia " & pagenotizia)
+	'Se ci sono 0 articoli allora resetta i valori
+	If CLV1.Size = 0 And forcenoreload = False Then
+		page = 0
+		pagenotizia = 0
+	End If
+	
+	Dim notizie As Boolean
+	If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Notizie" Then notizie = True
+	If Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadinfos Then silenzioso = True
+	If silenzioso = False Then
+		Select ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title
+			Case "Notizie"
+				If recentview = "Search" Then
+					Caricamento("Carico le Notizie ...", True)
+					Exit
+				End If
+				If ((pagenotizia + numeroarticoli) / numeroarticoli) = 1 Then
+					Caricamento("Caricamento Notizie in Corso..." & CRLF & "[Pagina 1]", True)
+				Else
+					Caricamento("Caricamento Notizie in Corso..." & CRLF & "[Pagina " & Floor((((pagenotizia + numeroarticoli) / numeroarticoli) - 1)) & "]", True)
+				End If
+			Case Else
+				Caricamento("Caricamento " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title & " in Corso..." & CRLF & "[Pagina " & ((page + numeroarticoli) / numeroarticoli) & "]", True)
+		End Select 
+	End If
+	If reloadfav Then
+		Sleep(100)
+		Caricamento("Ricarico le Informazioni ...", True)
+		CLV1.Clear
+		For num = 0 To indirizzi.Size - 1 
+			selected = num
+			Dim dividi As List = Regex.Split("\|", indirizzi.Get(selected))
+			Dim descr As String = ""
+			If dividi.Size > 3 Then descr = dividi.Get(3)
+			CLV1.InsertAt(selected, CreateItem(CLV1.AsView.Width, dividi.get(1),dividi.Get(2), descr), "")
+		Next
+		reloadfav = False
+		dlgdismiss
+		Return
+	End If
+	
+	'Inizializza il Reload
+	If Swipe.IsInitialized = False Then
+		Swipe.Initialize(CLV1, Me, "Swipe")
+		Dim PullToRefreshPanel As B4XView = xui.CreatePanel("")
+		PullToRefreshPanel.SetLayoutAnimated(0, 0, 0, 100%x, 70dip)
+		PullToRefreshPanel.LoadLayout("PullToRefresh")
+		Swipe.PullToRefreshPanel = PullToRefreshPanel
+		lblPullToRefresh.TextSize = Codici.AdattaTesto(lblPullToRefresh, "Sto Ricaricando ...")
+	End If
+	
+    numeroarticoliperpage = numeroarticoli
+	Dim backuppage As Int = page
+	Dim backuppagenotizia As Int = pagenotizia
+	If indirizzi.IsInitialized = False Then page = 0
+	If reloadmode = True And forcenoreload = False Then
+		page = 0
+		pagenotizia = 0
+	End If
+	Log("Carico Pagina " & ((page + numeroarticoli) / numeroarticoli) & " di " & Activity.title)
+	Dim urly As String = url & page
+	Wait For(Scarica(urly, "string", "", 0, False)) Complete (Result As String)
+	If Result <> "" Then
+		If reloadmode = True And forcenoreload = False Then
+			CLV1.Clear
+			indirizzi.Clear
+		End If
+		Try
+			Dim pages As List = Regex.split("<pubDate>", Result)
+			If pages.Size - 1 < numeroarticoli Then
+				Log("Numero Massimo Pagine Raggiunto!" & " [" & ((page + numeroarticoli) / numeroarticoli) & "]")
+				finecircolari = True
+			Else
+				finecircolari = False
+			End If
+		Catch
+			Log(LastException)
+			Log("Errore fatale durante la divisione degli articoli!")
+		End Try
+		parsing_testo(Result, pages.Size - 1)
+	Else
+		dlgdismiss
+		Log("Errore Caricamento " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title & "! Controlla il tuo collegamento a Internet!")
+		If silenzioso = False And Starter.inchiusura = False Then snackshow("Errore Caricamento " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title & "! Controlla il tuo collegamento a Internet!", True)
+		
+		If indirizzi.IsInitialized = True Then
+			If indirizzi.Size > 0 Then page = page - numeroarticoli
+			If indirizzi.Size = 0 Then
+				got = False
+				DSBottomNavigationView1.CheckedItem = 1
+			End If
+		Else
+			got = False
+			DSBottomNavigationView1.CheckedItem = 1
+		End If
+		
+		If reloadmode Then page = backuppage
+		If reloadmode Then pagenotizia = backuppagenotizia
+		'If reloadmode Then snackshow("Errore Caricamento, controlla il tuo collegamento ad Internet!", False)
+		If Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadinfos Then
+			If reloadinfos = False Then
+				Codici.DeleteCustomSettings("settings", "firsttime")
+				primavolta = True
+			End If
+			numeroselezionato = 2
+			DSBottomNavigationView1.CheckedItem = 1
+			If reloadinfos = False Then PanelNothing_ShowHide(True, "")
+			If reloadinfos Then
+				snackshow("Errore! Controlla il tuo collegamento ad Internet!", False)
+				SwipeHomeOK
+			End If
+		End If
+		
+		notizie = False
+	End If
+	
+	If reloadmode = True And notizie = False Then
+		Swipe.RefreshCompleted
+		ProgressBar1.Visible = False
+		reloadmode = False
+		lblPullToRefresh.Text = "Ricarica " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title
+	End If
+	
+	'Per lo scrolling di quando si caricano altri elementi
+	scrollato = False
+End Sub
+
+Sub Swipe_RefreshRequested
+	lblPullToRefresh.Text = "Sto Ricaricando ..."
+	ProgressBar1.Visible = True
+	reloadmode = True
+	get_elenco_circolari(True, numeroarticoliperpage, False)
+End Sub
+
+Sub parsing_testo(testo_completo As String,numero_circolari As Int)
+	Try
+		Dim notizie As Boolean
+		Dim wrotenotice As Boolean = False
+		If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Notizie" Then notizie = True
+		
+		If indirizzi.IsInitialized = False Then
+		    indirizzi.Initialize
+		End If
+		If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Circolari" Then
+			RecentCirc.Clear
+			File.Delete(File.DirInternal,"recentcircs")
+		End If
+		
+		Dim numeroarticoli As Int = numeroarticoliperpage + 1
+		Log("Numero Articoli: " & numeroarticoliperpage & CRLF & "Numero Articoli dopo Caricamento (Ipotetico): " & (indirizzi.Size + numeroarticoliperpage))
+		
+		Dim aggiunti As Int = 0
+
+		For numero = 1 To numero_circolari
+			Try
+				Dim titolo As List = Regex.Split("<title>", testo_completo)
+				Dim titolo2 As List = Regex.Split("</title>", titolo.get(numero + 1))
+				Dim temptit As String = titolo2.Get(0)
+				temptit = Codici.RimuoviACapo(temptit.Replace("&quot;",""""))
+				Dim data1 As List = Regex.Split("<pubDate>", testo_completo)
+				Dim data2 As List = Regex.Split("\+", data1.get(numero))
+				Dim link1 As List = Regex.Split("<link>", testo_completo)
+				Dim link2 As List = Regex.Split("</link>", link1.get(numero + 1))
+				Dim description1 As List = Regex.Split("<description>", testo_completo)
+				Dim description2 As List = Regex.Split("</description>", description1.get(numero + 1))
+				
+				Try
+					Dim linko As String = link2.Get(0)
+					If (linko.Contains("/circolari/") Or linko.Contains("/avvisi/")) And notizie Then
+						Continue
+					End If
+					indirizzi.add(Codici.RimuoviACapo(link2.Get(0) & "|" & temptit & "|" & Codici.TraduciDataRSS(data2.Get(0)) & "|" & Codici.RimuoviACapo(Codici.OttieniDescrizione(description2.Get(0)))))
+					aggiunti = aggiunti + 1
+					
+					If page = 0 Then
+						If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Circolari" And numero < 4 Then
+							'Crea il Pannello Circolari Recenti... aggiungi contenuti
+							Try
+								RecentCirc.Add(temptit)
+								Dim TextWriter1 As TextWriter
+								TextWriter1.Initialize(File.OpenOutput(File.DirInternal,"recentcircs", True))
+								TextWriter1.WriteLine(temptit)
+								TextWriter1.Close
+							Catch
+								Log(LastException)
+								Log("Errore Scrittura Circolare Recente Numero " & numero) 
+							End Try
+						Else If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Avvisi" And numero = 1 Then
+							'Aggiunge Cose al Pannello Ultimo Avviso
+							Try
+								Dim listtemp As List
+								If listtemp.IsInitialized = False Then listtemp.Initialize
+								listtemp.AddAll(Array As String(temptit, Codici.TraduciDataRSS(data2.Get(0)), Codici.RimuoviACapo(Codici.OttieniDescrizione(description2.Get(0))), Codici.OttieniImmagine(description2.Get(0))))
+								File.WriteList(File.DirInternal, "ultimoavviso", listtemp)
+								listtemp.clear
+							Catch
+								Log(LastException)
+								Log("Errore Scrittura Ultimo Avviso Caricato")
+							End Try
+						Else If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Notizie" And wrotenotice = False Then
+							'Aggiunge Cose Riguardo le Ultime Notizie Caricate
+							Try
+								File.WriteString(File.DirInternal, "RecentNotice", indirizzi.Get(0))
+								wrotenotice = True
+							Catch
+								Log(LastException)
+								Log("Errore Scrittura Ultima Notizia Caricata")
+							End Try
+						End If
+					End If
+				Catch
+					Log(LastException)
+				End Try
+				
+			If indirizzi.Size < numeroarticoli Then
+				selected = numero - 1
+			Else
+			    selected = indirizzi.Size - 1
+			End If
+			If notizie Then selected = indirizzi.size - 1
+			
+				If ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title = "Avvisi" Then
+					CLV1.Add(CreateAvviso(CLV1.AsView.Width, temptit,Codici.TraduciDataRSS(data2.Get(0)), Codici.OttieniDescrizione(description2.Get(0)), Codici.OttieniImmagine(description2.Get(0))), "")
+				Else
+					CLV1.Add(CreateItem(CLV1.AsView.Width, temptit,Codici.TraduciDataRSS(data2.Get(0)), Codici.RimuoviACapo(Codici.OttieniDescrizione(description2.Get(0)))), "")
+				End If
+				'Swipe.CreateItemValue("", Array("Action 1", "Action 2", "Action 3"))
+				
+			Catch
+			End Try
+		Next
+		Log("Numero Articoli Caricati: " & indirizzi.Size & " | " & "Numero Articoli Mostrati: " & CLV1.Size)
+		
+		If notizie Then
+			If pagenotizia = 0 Then 
+				pagenotizia = numeroarticoliperpage
+				scrollaa = -1
+			End If
+			
+			If indirizzi.Size <= pagenotizia And finecircolari = False Then
+				If indirizzi.Size = 0 And page = (numeroarticoliperpage * 6) Then
+					dlgdismiss
+					snackshow("Errore Caricamento Notizie, riprova più tardi!", True)
+					pagenotizia = 0
+					page = 0
+					If Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadinfos Then
+						dlgdismiss
+						If reloadinfos Then
+							lblPullToRefreshHome.Text = "Ricarico le Informazioni ..." & Chr(0xF254)
+						Else
+							Codici.DeleteCustomSettings("settings", "firsttime")
+							primavolta = True
+						End If
+						numeroselezionato = 2
+						DSBottomNavigationView1.CheckedItem = 1
+						If reloadinfos = False Then PanelNothing_ShowHide(True, "")
+						If reloadinfos Then SwipeHomeOK
+					Else
+						DSBottomNavigationView1.CheckedItem = 1
+					End If
+					
+					Return
+				End If
+				page = page + numeroarticoliperpage
+				If scrollaa = 0 And pagenotizia > numeroarticoliperpage Then scrollaa = CLV1.Size - aggiunti
+				get_elenco_circolari(True, numeroarticoliperpage, True)
+				Return
+			Else
+				Log("Caricamento Notizie terminato! Valore indirizzi.Size=" & indirizzi.Size & " Valore pagenotizia(prima)=" & pagenotizia & " Valore pagenotizia(dopo)=" & (pagenotizia + numeroarticoliperpage))
+				If reloadmode Then
+					Swipe.RefreshCompleted
+					ProgressBar1.Visible = False
+					reloadmode = False
+					lblPullToRefresh.Text = "Ricarica " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title
+				End If
+				
+				pagenotizia = pagenotizia + numeroarticoliperpage
+				If (pagenotizia - indirizzi.Size) < numeroarticoliperpage Then pagenotizia = indirizzi.Size + numeroarticoliperpage
+				If scrollaa = 0 And pagenotizia > numeroarticoliperpage Then scrollaa = CLV1.Size - aggiunti
+			End If
+		End If
+		
+		If reloadinfos = False Then dlgdismiss
+		
+		'Per Ricerca e Altro
+		If got = False Then
+			got = True
+			Try
+				Ricerca(latestsearchrem)
+			Catch
+				Log(LastException)
+				Log("Errore durante il richiamo della Sub Ricerca")
+			End Try
+		End If
+		
+		'Decidere dove scrollare
+		If recentview = "school" Then
+			If CLV1.Size > numeroarticoli Then
+				Try
+					'Vuol dire che si è andati sotto per caricare altre circolari
+					If scrollaa = 0 And notizie = False Then scrollaa = CLV1.Size - aggiunti
+					If pagenotizia = numeroarticoliperpage Then scrollaa = -1
+					Log("Scrollo all'articolo: " & scrollaa)
+					Sleep(1)
+					If scrollaa > -1 Then CLV1.ScrollToItem(scrollaa)
+				Catch
+					Log("Errore durante lo Scrolling")
+					Log(LastException)
+				End Try
+			End If
+		End If
+		
+		scrollaa = 0
+		
+		If Codici.ReadCustomSettings("settings", "firsttime") = "true" Or reloadinfos Then
+			 If numeroselezionato2 = 2 Then
+				If reloadinfos Then 
+					lblPullToRefreshHome.Text = "Ricarico le Informazioni ..." & Chr(0xF252)
+				End If
+				selectitem(1)
+				Return
+			 Else If numeroselezionato2 = 1 Then
+				If reloadinfos Then
+					lblPullToRefreshHome.Text = "Ricarico le Informazioni ..." & Chr(0xF253)
+				End If
+				selectitem(3)
+				Return
+			 Else If numeroselezionato2 = 3 Then
+			 	dlgdismiss
+				If reloadinfos Then
+					lblPullToRefreshHome.Text = "Ricarico le Informazioni ..." & Chr(0xF254)
+				Else
+					Codici.DeleteCustomSettings("settings", "firsttime")
+					primavolta = True
+				End If
+				numeroselezionato = 2
+				DSBottomNavigationView1.CheckedItem = 1
+				If reloadinfos = False Then PanelNothing_ShowHide(True, "")
+				If reloadinfos Then SwipeHomeOK
+			 End If
+		End If
+		
+		If recentview = "school" Then
+			'Anima il tutto
+			Dim ad As AnimationData
+			ad.CLV = CLV1
+			If CLV1.Size > numeroarticoliperpage Then ad.Inizio = CLV1.FirstVisibleIndex + 4
+			ad.Massimo = 10
+			Wait For (CallSub3(Starter, "AnimazioneCLV", ad, Me)) Complete
+		End If
+	Catch
+		snackshow("C'è stato un errore durante il caricamento degli articoli... Riprova.", True)
+		Log(LastException)
+	End Try
+End Sub
+
+Private Sub CreateItem(Width As Int, Title As String, IDate As String, Descrizione As String) As Panel
+	Dim p As B4XView = xui.CreatePanel("")
+	Dim height As Int = 230dip
+	If GetDeviceLayoutValues.ApproximateScreenSize < 4.5 Then height = height + 30
+	p.SetLayoutAnimated(0, 0, 0, Width, height)
+	p.LoadLayout("Card1")
+	
+	lblTitle.Text = Title
+	lblDate.text = IDate
+	lblAction1.Text = Chr(0xF06E) & " Visualizza"
+	lblAction2.Text = "Agg. ai Preferiti " & Chr(0xF097)
+	lblDescrizione.Text = Descrizione
+	
+	If Descrizione.Replace(" ", "").Trim = "" Then lblDescrizione.Text = "Nessuna descrizione disponibile per quest'articolo."
+	
+	'Controlla se è stato aggiunto nei preferiti
+	If Codici.CheckPreferito(indirizzi.Get(selected)) Then lblAction2.Text = "Rimuovi Preferito " & Chr(0xF02E)
+	
+	'Controlla se è stato Visualizzato
+	Try
+		If File.Exists(File.DirInternal,"seen") = True And Codici.ReadCustomSettings("settings", "noseen") <> "true" Then
+			Dim strLinea As List = File.ReadList(File.DirInternal,"seen")
+			For line = 1 To strLinea.Size
+				If strLinea.Get(line - 1) = indirizzi.Get(selected) Then
+					lblTitle.Typeface = Typeface.CreateNew(Typeface.DEFAULT,Typeface.STYLE_NORMAL)
+					Exit
+				End If
+			Next
+		End If
+	Catch
+		Log("Errore Caricamento Visualizzato in Notizie / Circolari !")
+		Log(LastException)
+	End Try
+	
+	
+	
+	Codici.SetColorStateList(lblAction1, xui.Color_LightGray, lblAction1.TextColor)
+	Codici.SetColorStateList(lblAction2, xui.Color_LightGray, lblAction2.TextColor)
+	'ImageView1.SetBitmap(xui.LoadBitmapResize(File.DirAssets, Image, ImageView1.Width, ImageView1.Height, True))
+	
+	Dim Pannello As Panel = lblTitle.Parent
+	
+    'Cose per adattare
+	Dim su As StringUtils
+	If lblDescrizione.Height > su.MeasureMultilineTextHeight(lblDescrizione, lblDescrizione.Text) Then
+		Dim jij As Int = lblDescrizione.Height
+		lblDescrizione.Height = su.MeasureMultilineTextHeight(lblDescrizione, lblDescrizione.Text)
+		jij = jij - lblDescrizione.Height
+		Pannello.Height = Pannello.Height - jij
+		lblAction1.Top = lblAction1.Top - jij
+		lblAction2.Top = lblAction1.Top
+		p.Height = Pannello.Height + 20dip
+	Else If lblDescrizione.Height < su.MeasureMultilineTextHeight(lblDescrizione, lblDescrizione.Text) Then
+		lblDescrizioneMore.Visible = True
+	End If
+	
+	If lblTitle.Height < su.MeasureMultilineTextHeight(lblTitle,lblTitle.Text) Then
+		lblTitle.Height = su.MeasureMultilineTextHeight(lblTitle,lblTitle.Text)
+		lblDate.Top = lblTitle.Height + 3dip
+		lblDescrizione.Top = lblDate.Top + lblDate.Height
+		lblDescrizioneMore.Top = (lblDescrizione.Top + lblDescrizione.Height) - lblDescrizioneMore.Height
+		lblAction1.Top = lblDescrizione.Top + lblDescrizione.Height
+		lblAction2.Top = lblAction1.Top
+		Pannello.Height = lblAction1.Top + lblAction1.Height + 3dip
+		
+		p.Height = Pannello.Height + 15dip
+	End If
+    
+	Return p
+End Sub
+
+Private Sub CreateAvviso(Width As Int, Title As String, IDate As String, descrizione As String, immagine As String) As Panel
+	Dim p As B4XView = xui.CreatePanel("")
+	Dim height As Int = 190dip
+	If GetDeviceLayoutValues.ApproximateScreenSize < 4.5 Then height = height + 30
+	p.SetLayoutAnimated(0, 0, 0, Width, height)
+	p.LoadLayout("CardAvviso")
+	
+	Dim Panelboh As Panel = lblAvviso.Parent
+	
+	If Title = "loading" Then
+		PanelAvvisoLoad.Visible = True
+		Panelboh.Visible = False
+		PanelAvvisoLoad.BringToFront
+		Return p
+	End If
+	
+	lblTitle.Text = Title
+	lblDate.text = IDate
+	lblAvviso.Text = descrizione
+	
+	Dim su As StringUtils
+	Dim diff As Int = su.MeasureMultilineTextHeight(lblAvviso,lblAvviso.Text) - lblAvviso.height
+	lblAvviso.Height = su.MeasureMultilineTextHeight(lblAvviso,lblAvviso.Text)
+	diff = diff + 10dip
+	Panelboh.Height = diff + Panelboh.height
+	p.SetLayoutAnimated(0,0,0,Width,diff + height)
+    
+	If immagine <> "" Then
+		ImageAvviso.Tag = immagine
+		ApplicaImmagine(immagine, ImageAvviso, ProgressBarAvviso)
+	Else
+		lblTitle.Width = lblAvviso.Width
+	    lblDate.Width = lblAvviso.Width
+		ImageAvviso.Visible = False
+	   'ImageAvviso.SetBackgroundImage(xui.LoadBitmapResize(File.DirAssets, "logo_scuola_scontorn.png", ImageAvviso.Width, ImageAvviso.Height, True))
+	End If
+	
+	Return p
+End Sub
+
+Sub ApplicaImmagine(testo As String,pannello As ImageView, progress As ProgressBar)
+	progress.Visible = True
+	Dim sel As Int = selected
+	Wait For(Scarica(testo, "file", "immaginecache" & sel, 0, True)) Complete (Result As String)
+    
+	progress.Visible = False
+    
+	Try
+		If File.Exists(File.DirInternalCache, "immaginecache" & sel) Then
+			Dim bg As Bitmap = LoadBitmapResize(File.DirInternalCache, "immaginecache" & sel, pannello.Width, pannello.Height, True)
+			pannello.SetBackgroundImage(bg).Gravity = Gravity.CENTER
+			File.Delete(File.DirInternalCache, "immaginecache" & sel)
+		End If
+	Catch
+		Log(LastException)
+		Log("Errore durante il caricamento dell'immagine: " & testo)
+	End Try
+End Sub
+
+Sub lblAction1_Click
+	Try
+		Dim index As Int = CLV1.GetItemFromView(Sender)
+		selected = index
+		Dim dividi As List = Regex.Split("\|", indirizzi.Get(index))
+		Visualizzas(dividi.Get(0), dividi.Get(1), indirizzi.Get(index))
+	Catch
+		snackshow("C'è stato un errore durante il caricamento dell'articolo selezionato", True)
+	End Try
+End Sub
+
+Sub lblAction2_Click
+	Dim index As Int = CLV1.GetItemFromView(Sender)
+	Dim b As Label = Sender
+	Dim dividi As List = Regex.Split("\|", indirizzi.Get(index))
+
+	If Not(b.Text = "Rimuovi Preferito " & Chr(0xF02E)) Then
+		b.Text = "Rimuovi Preferito " & Chr(0xF02E)
+		Codici.Aggiungi_Preferito(indirizzi.Get(index))
+		If Codici.ReadCustomSettings("settings", "nosavefav") <> "true" Then
+			'Aggiunge Pagina Offline
+			Wait For(Scarica(dividi.Get(0), "file", Codici.DetermineOfflineTitle(dividi.Get(0)), 0, False)) Complete (Result As String)
+			If Result <> "" Then
+				'Controlla se esiste ancora nei preferiti, se non c'è lo elimina
+				Try
+					If Codici.CheckPreferito(indirizzi.Get(index)) = False Then File.Delete(File.DirInternal, Codici.DetermineOfflineTitle(dividi.Get(0)))
+				Catch
+					File.Delete(File.DirInternal, Codici.DetermineOfflineTitle(dividi.Get(0)))
+				End Try
+			End If
+		End If
+	Else
+		Codici.Rimuovi_Preferito(indirizzi.Get(index))
+		b.Text = "Agg. ai Preferiti " & Chr(0xF097)
+	End If
+End Sub
+
+Sub CheckIndirizzo(indirizzo As String)
+	If indirizzi.IsInitialized = False Then Return
+	Try
+	For num = 0 To indirizzi.Size - 1
+		If indirizzi.Get(num) = indirizzo Then
+			selected = num
+			Try
+				Reloadselected
+			Catch
+				Log(LastException)
+			End Try
+			Return
+		End If
+	Next
+	Catch
+		Log(LastException)
+		If got = True Then
+			got = False
+			reloadfav = True
+		End If
+	End Try
+End Sub
+#End Region
+
+Sub mostra_preferiti
+	Dim LeggiTxt As TextReader
+	Dim strLinea As List
+	If preferiti.IsInitialized = False Then
+		preferiti.Initialize
+		Else
+		preferiti.clear
+	End If
+	ShowTutorial
+	
+	If File.Exists(File.DirInternal,"favourites") = True Then
+		NoFav.RemoveView
+		LeggiTxt.Initialize(File.OpenInput(File.DirInternal,"favourites"))
+		strLinea = LeggiTxt.ReadList
+	Else
+		NoFav.Visible = True
+	    NoFav.RemoveView
+		CLV2.Add(NoFav, "")
+			Return
+	End If
+	For line = 1 To strLinea.Size
+		Try
+			preferiti.add(strLinea.Get(strLinea.Size - line))
+			Dim dividi As List = Regex.Split("\|", strLinea.Get(strLinea.Size - line))
+			Dim descr As String = "Nessuna Descrizione disponibile ..."
+			If dividi.Size > 3 Then descr = dividi.Get(3)
+			CLV2.Add(CreateItem2(CLV2.AsView.Width, dividi.Get(1), dividi.Get(2), line, descr), "")
+		Catch
+		End Try
+		
+	Next
+	
+	If strLinea.Size = 0 Then
+		NoFav.Visible = True
+		NoFav.RemoveView
+		CLV2.Add(NoFav, "")
+	End If
+End Sub
+
+Private Sub CreateItem2(Width As Int, Title As String, IDate As String, Numero As Int, Descrizione As String) As Panel
+	Dim p As B4XView = xui.CreatePanel("")
+	Dim Height As Int = 280dip
+	If GetDeviceLayoutValues.ApproximateScreenSize < 4.5 Then Height = Height + 30
+	p.SetLayoutAnimated(0, 0, 0, Width, Height)
+	p.LoadLayout("CardFav")
+	
+	lblTitleFav.Text = Title
+	lblDateFav.text = IDate
+	lblAction1Fav.Text = Chr(0xF06E) & " Visualizza"
+	lblAction2Fav.Text = "Rimuovi Preferito " & Chr(0xF02E)
+	lblDescrizioneFav.Text = Descrizione
+	
+	Dim extratext As String
+	Dim dividi() As String = Regex.Split("\|", preferiti.Get(preferiti.Size - 1))
+	If dividi(0).Contains("/circolari/") Then
+		extratext = extratext & Chr(0xF15C)
+	Else
+		extratext = extratext & Chr(0xF1EA)
+	End If
+	If File.Exists(File.DirInternal, Codici.DetermineOfflineTitle(dividi(0))) Then extratext = extratext & "  " & Chr(0xF0AB)
+	lblNumFav.text = Chr(0xF02E) & " #" & Numero & CRLF & CRLF & extratext
+	
+	Codici.SetColorStateList(lblAction1Fav, xui.Color_LightGray, lblAction1Fav.TextColor)
+	Codici.SetColorStateList(lblAction2Fav, xui.Color_LightGray, lblAction2Fav.TextColor)
+	
+	Dim Pannello As Panel = lblTitleFav.Parent
+	
+	'Cose per adattare
+	Dim su As StringUtils
+	If lblDescrizioneFav.Height > su.MeasureMultilineTextHeight(lblDescrizioneFav, lblDescrizioneFav.Text) Then
+		lblDescrizioneFav.Height = su.MeasureMultilineTextHeight(lblDescrizioneFav, lblDescrizioneFav.Text)
+	Else If lblDescrizioneFav.Height < su.MeasureMultilineTextHeight(lblDescrizioneFav, lblDescrizioneFav.Text) Then
+		lblDescrizioneMoreFav.Visible = True
+	End If
+	
+	lblTitleFav.Height = su.MeasureMultilineTextHeight(lblTitleFav,lblTitleFav.Text) + 6dip
+	lblNumFav.Top = lblTitleFav.Top + (lblTitleFav.Height / 2)
+	lblNumFav.Height = su.MeasureMultilineTextHeight(lblNumFav,lblNumFav.Text)
+	If lblTitleFav.Height < su.MeasureMultilineTextHeight(lblNumFav,lblNumFav.Text) Then lblTitleFav.Height = lblNumFav.Height
+	lblDateFav.Top = lblTitleFav.Height + 3dip
+	
+	Dim lowerpoint As Int = lblDateFav.Top + lblDateFav.Height
+	If (lblNumFav.Top + lblNumFav.Height) > lowerpoint Then lowerpoint = lblNumFav.Top + lblNumFav.Height
+	
+	lblDescrizioneFav.Top = lowerpoint + 3dip
+	lblDescrizioneMoreFav.Top = (lblDescrizioneFav.Top + lblDescrizioneFav.Height) - lblDescrizioneMoreFav.Height
+	lblAction1Fav.Top = lblDescrizioneFav.Top + lblDescrizioneFav.Height - 20dip
+	lblAction2Fav.Top = lblAction1Fav.Top
+	Pannello.Height = lblAction1Fav.Top + lblAction1Fav.Height + 15dip
+	p.Height = Pannello.Height + 15dip
+	
+	lblTitleFav.TextSize = Codici.AdattaTesto(lblTitleFav, lblTitleFav.Text)
+	
+	Return p
+End Sub
+
+Sub lblAction1Fav_Click
+	Dim index As Int = CLV2.GetItemFromView(Sender)
+	If TutorialPanel.Visible = True Then index = index - 1
+	Dim strLinea As List = File.ReadList(File.DirInternal,"favourites")
+	Dim dividi As List = Regex.Split("\|", strLinea.Get(strLinea.Size - (index + 1)))
+	Visualizzas(dividi.Get(0), dividi.Get(1), strLinea.Get(strLinea.Size - (index + 1)))
+	
+	CheckIndirizzo(strLinea.get(strLinea.Size - (index + 1)))
+End Sub
+
+Sub lblAction2Fav_Click
+	Dim index As Int = CLV2.GetItemFromView(Sender)
+	'Per Correggere l'Errore se il Tutorial è Visible
+	If TutorialPanel.Visible = True Then index = index - 1
+	Codici.Rimuovi_Preferito(preferiti.Get(index))
+	Try
+		'CLV2.RemoveAt(index)		
+		CheckIndirizzo(preferiti.Get(index))
+	Catch
+		Log(LastException)
+		Log("Errore durante la rimozione del Preferito")
+	End Try
+	
+	'Anima il tutto
+	Dim recenti As String = recentview
+	Dim ad As AnimationData
+	ad.CLV = CLV2
+	ad.inverso = True
+	ad.Inizio = index + 1
+	If TutorialPanel.Visible Then ad.Inizio = ad.Inizio + 1
+	ad.Massimo = 1
+	ad.tempoanimazione = 400
+	ad.temposuccessivo = 400
+	Wait For (CallSub3(Starter, "AnimazioneCLV", ad, Me)) Complete
+	If recentview <> recenti Then Return
+	
+	CLV2.Clear
+	mostra_preferiti
+End Sub
+
+#Region Impostazioni
+Sub SetSettings
+	ShowTutorial
+	
+	'Inizializziamo i Pannelli
+	
+	'Pannello Informazioni
+	PanelInfoSettings.RemoveView
+	CLV3.Add(PanelInfoSettings,"")
+	
+	'Pannello Stile
+	StylePanel.RemoveView
+	CLV3.Add(StylePanel,"")
+	ClassicStyle.SetBackgroundImage(LoadBitmapResize(File.DirAssets, "classic.jpg", ClassicStyle.Width, ClassicStyle.Height, True)).Gravity = Gravity.CENTER
+	NewStyle.SetBackgroundImage(LoadBitmapResize(File.DirAssets, "modern.jpg", NewStyle.Width, NewStyle.Height, True)).Gravity = Gravity.CENTER
+	
+	'Pannello Attività
+	AttivitaPanel.RemoveView
+	CLV3.Add(AttivitaPanel,"")
+	ButtonActHome.Text = Chr(0xF015) & CRLF & "Home"
+	ButtonActNotizie.Text = Chr(0xF1EA) & CRLF & "Notizie"
+	ButtonActOrario.Text = Chr(0xF017) & CRLF & "Orario"
+	ButtonActOrario.TextSize = Codici.AdattaTesto(ButtonActOrario, ButtonActOrario.Text)
+	ButtonActHome.TextSize = Codici.AdattaTesto(ButtonActHome, ButtonActHome.Text)
+	ButtonActNotizie.TextSize = Codici.AdattaTesto(ButtonActNotizie, ButtonActNotizie.Text)
+	
+	'Pannello Funzioni
+	FunctionsPanel.RemoveView
+	CLV3.Add(FunctionsPanel,"")
+	
+	'Pannello Aggiornamento
+	UpdatePanel.RemoveView
+	CLV3.Add(UpdatePanel,"")
+	LabelVersion.Text = "Versione " & Application.VersionName & " (Clicca per il Changelog)"
+	
+	'Pannello Ripristino
+	ResetPanel.RemoveView
+	CLV3.Add(ResetPanel,"")
+	
+	CheckSettings
+End Sub
+
+Sub CheckSettings
+	LoadSet = True
+	
+	'Controlliamo le Impostazioni
+    If Codici.ReadCustomSettings("settings", "noseen") = "true" Then checkseen.Checked = False
+	If Codici.ReadCustomSettings("settings", "checkcircolari") <> "true" Then checkcircolari.Checked = False
+	If Codici.ReadCustomSettings("settings", "checknotice") <> "true" Then checknotice.Checked = False
+	If Codici.ReadCustomSettings("settings", "onlywifi") <> "true" Then checkonlywifi.Checked = False
+	If Codici.ReadCustomSettings("settings", "nosavefav") = "true" Then checksavefav.Checked = False
+	If Codici.ReadCustomSettings("settings", "checkeventi") <> "true" Then checkeventi.Checked = False
+	
+	If Codici.ReadCustomSettings("settings", "checknotifiche") <> "false" Then
+		checknotifiche.Checked = True
+	Else
+		checknotifiche_CheckedChange(False)
+	End If
+	
+	'Controlla l'Azione dell'Avvio
+	Dim startaction As String = Codici.ReadCustomSettings("settings", "startaction")
+	If startaction = "" Or startaction = "home" Then ButtonActHome.Color = 0xFFF0E68C
+	If startaction = "notizie" Then ButtonActNotizie.Color = 0xFFF0E68C
+	If startaction = "orario" Then ButtonActOrario.Color = 0xFFF0E68C
+	
+	'Pezzo forte: Carica le Impostazioni riguardanti il tempo
+	Dim lettura As Int = Codici.ReadCustomSettings("settings", "checktime")
+	
+	Select lettura
+		Case 15
+			DetermineTime.Value = 0
+		Case 30
+			DetermineTime.Value = 1
+	    Case 45
+			DetermineTime.Value = 2
+		Case 60
+			DetermineTime.Value = 3
+		Case 90
+			DetermineTime.Value = 4
+		Case 120
+			DetermineTime.Value = 5
+		Case 180
+			DetermineTime.Value = 6
+		Case 360
+			DetermineTime.Value = 7
+		Case 720
+			DetermineTime.Value = 8
+		Case 1440
+			DetermineTime.Value = 9
+		Case Else
+			DetermineTime.Value = 3
+			lettura = 60
+	End Select
+	
+	If lettura <= 60 Then
+		DetermineTimeText.Text = "Controllerò nuovi avvisi ogni " & lettura & " minuti"
+	Else If lettura = 90 Then
+		DetermineTimeText.Text = "Controllerò nuovi avvisi ogni ora e mezza"
+	Else If lettura > 90 Then
+		DetermineTimeText.Text = "Controllerò nuovi avvisi ogni " & (lettura/60) & " ore"
+	End If
+	
+	If checknotice.Checked = False And checkcircolari.Checked = False Then DetermineTime.Enabled = False
+	
+	LoadSet = False
+	
+	'Anima le cose
+	Dim ad As AnimationData
+	ad.CLV = CLV3
+	Wait For (CallSub3(Starter, "AnimazioneCLV", ad, Me)) Complete
+End Sub
+
+Sub ResetButton_Click
+	Msgbox2Async("Vuoi Eliminare TUTTI i dati dell'App Cantone? Una volta cliccato su sì l'azione è Irreversibile!","Resettare i Dati?","Sì, Procedi.", "","No, Non fare nulla!",Null,False)
+	Wait For Msgbox_Result (Result As Int)
+	If Result = DialogResponse.POSITIVE Then
+		'Qui la parte di eliminazione di TUTTI i dati
+		DeleteFolderRecursive(File.DirInternal)
+		Msgbox("Tutto è stato resettato, chiudo.","Azione Completata.")
+		Activity.Finish
+	End If
+End Sub
+
+Sub DeleteFolderRecursive(Folder As String)
+	For Each f As String In File.ListFiles(Folder)
+		If File.IsDirectory(Folder, f) Then
+			DeleteFolderRecursive (File.Combine(Folder, f))
+		End If
+		File.Delete(Folder, f)
+	Next
+End Sub
+
+
+Sub LabelVersion_Click
+	MsgboxAsync(Changelog.GetChanges(249), "Storico Aggiornamenti")
+End Sub
+
+Sub ResetSeen_Click
+	Msgbox2Async("Vuoi Eliminare la Cronologia degli Articoli Visualizzati?","Elimino?","Sì, Cancella.", "","No, aspetta!",Null,False)
+	Wait For Msgbox_Result (Result As Int)
+	If Result = DialogResponse.POSITIVE Then
+		File.Delete(File.DirInternal,"seen")
+		If got = True Then
+			got = False
+			reloadfav = True
+		End If
+	End If
+End Sub
+
+Sub checkseen_CheckedChange(Checked As Boolean)
+	'Non Fare nulla se le Impostazioni si stanno Caricando
+	If LoadSet = True Then
+		Return
+	End If
+	
+	If Checked = False Then
+		Codici.WriteCustomSettings("settings", "noseen", "true")
+	Else
+		Codici.WriteCustomSettings("settings", "noseen", "false")
+	End If
+	
+	If got = True Then
+		got = False
+		reloadfav = True
+	End If
+End Sub
+
+Sub ResetFav_Click
+	Msgbox2Async("Vuoi Cancellare TUTTI i Preferiti e le relative pagine abilitate alla lettura Offline?","Elimino?","Sì, Cancella.", "","No, aspetta!",Null,False)
+	Wait For Msgbox_Result (Result As Int)
+	If Result = DialogResponse.POSITIVE Then
+		Try
+			Dim strLinea As List = File.ReadList(File.DirInternal,"favourites")
+			For line = 0 To strLinea.Size - 1
+				Codici.Rimuovi_Preferito(strLinea.Get(line))
+			Next
+		Catch
+			Log("Nessun errore, il file Preferiti non esiste, quindi non lo cancello")
+		End Try
+		File.Delete(File.DirInternal,"favourites")
+		If got = True Then
+			got = False
+			reloadfav = True
+		End If
+	End If
+End Sub
+
+#Region Notifiche
+Sub DetermineTime_ValueChanged (Value As Int, UserChanged As Boolean)
+	If LoadSet Or UserChanged = False Then Return
+	
+	Dim num As Int = 60
+	
+	Select Value
+		Case 0
+			num = 15
+		Case 1
+			num = 30
+		Case 2
+			num = 45
+		Case 3
+			num = 60
+		Case 4
+			num = 90
+		Case 5
+			num = 120
+		Case 6
+			num = 180
+		Case 7
+			num = 360
+		Case 8
+			num = 720
+		Case 9
+			num = 1440
+	End Select
+	
+	If num <= 60 Then
+		DetermineTimeText.Text = "Controllerò nuovi avvisi ogni " & num & " minuti"
+	Else If num = 90 Then
+		DetermineTimeText.Text = "Controllerò nuovi avvisi ogni ora e mezza"
+	Else If num > 90 Then
+		DetermineTimeText.Text = "Controllerò nuovi avvisi ogni " & (num/60) & " ore"
+	End If
+	Codici.WriteCustomSettings("settings", "checktime", num)
+	
+	CallSub(Notifiche_Cantone,"RestartService")
+End Sub
+
+Sub checknotifiche_CheckedChange(Checked As Boolean)
+	If Checked And LoadSet = False Then
+		Codici.WriteCustomSettings("settings", "checknotifiche", "true")
+		If checknotice.Checked = False And checkcircolari.Checked = False And checkeventi.Checked = False Then
+			Codici.WriteCustomSettings("settings", "checkcircolari", "true")
+			Codici.WriteCustomSettings("settings", "checkeventi", "true")
+			
+			checknotice.Enabled = True
+			checknotice.Checked = True
+			checkcircolari.Checked = True
+			checkeventi.Checked = True
+		Else
+			CallSub(Me,"checkdisable")
+		End If
+		Log("Abilito le Notifiche")
+	Else If Checked = False And LoadSet = False Then
+		Codici.WriteCustomSettings("settings", "checknotifiche", "false")
+		Log("Disabilito le Notifiche")
+		
+		CallSub(Me,"checkdisable")
+	End If
+	
+	checkcircolari.Enabled = Checked
+	checknotice.Enabled = Checked
+	checkonlywifi.Enabled = Checked
+	checkeventi.Enabled = Checked
+	DetermineTime.Enabled = Checked
+End Sub
+Sub checkcircolari_CheckedChange(Checked As Boolean)
+	'Non Fare nulla se le Impostazioni si stanno Caricando
+	If LoadSet Or checkcircolari.Enabled = False Then Return
+	
+	If Checked Then
+		Codici.WriteCustomSettings("settings", "checkcircolari", "true")
+	Else
+		Codici.WriteCustomSettings("settings", "checkcircolari", "false")
+	End If
+	
+	CallSub(Me,"checkdisable")
+End Sub
+Sub checknotice_CheckedChange(Checked As Boolean)
+	'Non Fare nulla se le Impostazioni si stanno Caricando
+	If LoadSet Or checknotice.Enabled = False Then Return
+	
+	If Checked = True Then
+		Codici.WriteCustomSettings("settings", "checknotice", "true")
+	Else
+		Codici.WriteCustomSettings("settings", "checknotice", "false")
+	End If
+	
+	CallSub(Me,"checkdisable")
+End Sub
+Sub checkeventi_CheckedChange(Checked As Boolean)
+    If LoadSet Or checkeventi.Enabled = False Then Return
+	
+	If Checked Then
+		Codici.WriteCustomSettings("settings", "checkeventi", "true")
+	Else
+		Codici.WriteCustomSettings("settings", "checkeventi", "false")
+	End If
+	
+	CallSub(Me,"checkdisable")
+End Sub
+Sub checkdisable
+	Dim todisable As Boolean = False
+	If (checknotice.Checked = False And checkcircolari.Checked = False And checkeventi.Checked = False) Or checknotifiche.Checked = False Then todisable = True
+	If todisable = True And checknotifiche.Checked And LoadSet = False Then
+		checknotifiche.Enabled = False
+		checknotifiche.Checked = False
+		checknotifiche.Enabled = True
+	End If
+	
+	If todisable Then
+		If LoadSet Then Return
+		CallSub(Notifiche_Cantone,"StopAll")
+	Else
+		DetermineTime.Enabled = True
+		If LoadSet Then Return
+		If Notifiche_Cantone.servicerunning = False Then StartService(Notifiche_Cantone)
+	End If
+	
+	If todisable And LoadSet = False Then
+		DetermineTime.Enabled = False
+		checknotifiche.Enabled = False
+		checknotifiche.Checked = False
+		checknotifiche.Enabled = True
+	End If
+End Sub
+#End Region
+
+Sub checkonlywifi_CheckedChange(Checked As Boolean)
+	'Non Fare nulla se le Impostazioni si stanno Caricando
+	If LoadSet Then Return
+	
+	If Checked = True Then
+		Codici.WriteCustomSettings("settings", "onlywifi", "true")
+	Else
+		Codici.WriteCustomSettings("settings", "onlywifi", "false")
+	End If
+End Sub
+
+Sub ClassicStyle_Click
+	If mode = "classic" Then
+		snackshow("Lo Stile Classico è stato già applicato!",False)
+		Return
+	End If
+	Codici.WriteCustomSettings("settings", "style", "classic")
+	page = 0
+	pagenotizia = 0
+    RecreateActivity
+End Sub
+
+Sub NewStyle_Click
+	If mode = "modern" Then
+		snackshow("Lo Stile Moderno è stato già applicato!",False)
+		Return
+	End If
+	Codici.WriteCustomSettings("settings", "style", "modern")
+	page = 0
+	pagenotizia = 0
+	RecreateActivity
+End Sub
+
+Sub Checkupdate_Click
+	'Qui dovrebbe aprire il Play Store...
+	Try
+		Dim p As PhoneIntents
+		StartActivity(p.OpenBrowser("https://play.google.com/store/apps/details?id=cantone.appmobile"))
+		Return
+	Catch
+		snackshow("Errore durante l'Apertura del Play Store ...", True)
+		Log(LastException)
+	End Try
+End Sub
+
+Sub checksavefav_CheckedChange(Checked As Boolean)
+	If LoadSet Then Return
+	If checksavefav.Checked Then
+		Codici.WriteCustomSettings("settings", "nosavefav", "false")
+	Else
+		Codici.WriteCustomSettings("settings", "nosavefav", "true")
+	End If
+End Sub
+
+Sub ButtonAct_Click
+	Dim boh As Button = Sender
+	If boh.Tag = Codici.ReadCustomSettings("settings", "startaction") Then Return
+	
+	'Salva
+	Codici.WriteCustomSettings("settings", "startaction", boh.Tag)
+	
+	'Resetta i colori
+	ButtonActHome.Color = Colors.White
+	ButtonActNotizie.Color = Colors.White
+	ButtonActOrario.Color = Colors.White
+	
+	boh.Color = 0xFFF0E68C
+End Sub
+#End Region
+
+#Region Tutorial
+Sub CloseTutorial_Click
+	Dim index As Int = CurrentCLV.GetItemFromView(Sender)
+	Dim tempview As String = recentview
+	
+	'Animazione
+	Dim ad As AnimationData
+	ad.CLV = CurrentCLV
+	ad.inverso = True
+	ad.Massimo = 1
+	ad.Inizio = index + 1
+	ad.tempoanimazione = 400
+	ad.temposuccessivo = 400
+	Wait For (CallSub3(Starter, "AnimazioneCLV", ad, Me)) Complete
+	If recentview <> tempview Then Return
+	
+	Try
+		CurrentCLV.RemoveAt(index)
+		TutorialPanel.Visible = False
+		
+		'Salva il Codice
+		Codici.WriteCustomSettings("settings", SetTutorialName, "true")
+	Catch
+		Log("Si è verificato un errore durante la cancellazione del Tutorial!")
+		Log(LastException)
+	End Try
+End Sub
+
+Sub ShowTutorial
+	If Codici.ReadCustomSettings("settings", SetTutorialName) = "true" Then
+		TutorialPanel.Visible = False
+		Return
+	End If
+	TutorialPanel.RemoveView
+	CurrentCLV.Add(TutorialPanel,"")
+	TutorialPanel.Visible = True
+	CurrentCLV.AsView.Height = CurrentCLV.AsView.Height + TutorialPanel.Height
+End Sub
+
+Sub SetTutorialName() As String
+	'Un Tutorial per Pagina
+	'Per limitazioni.. ma chissene
+	Dim retv As String
+	If CurrentCLV = CLVD Then
+		retv = "tutmenu"
+	End If
+	If CurrentCLV = CLV3 Then
+		retv = "tutoptions"
+	End If
+	If CurrentCLV = CLV2 Then
+		retv = "tutfav"
+	End If
+	If CurrentCLV = CLV4 Then
+		retv = "tutinfo"
+	End If
+	Return retv
+End Sub
+
+Sub TutorialPanel2_Click
+	snackshow("Premi sulla X in alto a destra per rimuovere la scheda",False)
+End Sub
+#End Region
+
+
+
+Sub CLV1_ReachEnd
+	'Carica Altre Circolari!
+	If scrollato = False Then
+		scrollato = True
+		Log("Provo a caricare Altre Informazioni [" & numeroarticoliperpage & "]" & " Valore Corrente page=" & page)
+		LoadTimer.Initialize("LoadTimer",100)
+		LoadTimer.Enabled = True
+	End If
+End Sub
+Sub LoadTimer_tick
+	LoadTimer.Enabled = False
+	If finecircolari = True Then
+		Return
+	End If
+	
+	page = page + numeroarticoliperpage
+	Log("Timer Finito. Nuovo Valore di page=" & page)
+	get_elenco_circolari(False,numeroarticoliperpage,False)
+End Sub
+
+#Region Ricerca
+Sub Ricerca(modalita As String)
+	If (indirizzi.IsInitialized = False Or ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title <> "Circolari") And modalita = "circolari" Then
+		numeroselezionato2 = 2
+		CLV1.Clear
+		If indirizzi.IsInitialized Then indirizzi.Clear
+		page = 0
+		pagenotizia = 0
+		got = False
+		url = veryurl & "circolari?format=feed&type=rss&start="
+		latestsearchrem = "circolari"
+		SearchCircolari.Color = 0xFF31E7B6
+		SearchNotizie.Color = Colors.Transparent
+		ToolBar.Title = "Ricerca Circolari"
+		get_elenco_circolari(False,30,False)
+		Return
+	End If
+	
+	Dim Minimo As Int = 16
+	Dim caricato As Int = 0
+	If indirizzi.IsInitialized Then caricato = indirizzi.Size
+	If (indirizzi.IsInitialized = False Or ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title <> "Notizie" Or caricato < Minimo) And modalita = "notizie" Then
+		numeroselezionato2 = 3
+		CLV1.Clear
+		If indirizzi.IsInitialized Then indirizzi.Clear
+		page = 0
+		pagenotizia = 0
+		got = False
+		url = veryurl & "?format=feed&type=rss&start="
+		latestsearchrem = "notizie"
+		SearchNotizie.Color = 0xFF31E7B6
+		SearchCircolari.Color = Colors.Transparent
+		ToolBar.Title = "Ricerca Notizie"
+		get_elenco_circolari(False, 16, False)
+		Return
+	End If
+	
+	Dim nomi As List
+	nomi.Initialize
+	For num = 0 To indirizzi.Size - 1
+		Dim dividi As List = Regex.Split("\|", indirizzi.Get(num))
+		nomi.Add(dividi.get(1) & " | " & dividi.Get(2))
+	Next
+	
+	ToolBar.Title = "Ricerca " & ScegliElementi.Menu.GetItem(numeroselezionato2 - 1).Title
+	Activity.Title = ToolBar.Title
+	Dim maxipage As Int = 90
+	SearchCircolari.Color = 0xFF31E7B6
+	SearchNotizie.Color = Colors.Transparent
+	If modalita = "notizie" Then
+		maxipage = 147
+		SearchNotizie.Color = 0xFF31E7B6
+		SearchCircolari.Color = Colors.Transparent
+	End If
+	SearchView1.SetItems(nomi,False,maxipage)
+	
+	Sleep(0)
+	ime.ShowKeyboard(SearchView1.et)
+End Sub
+
+Private Sub IME_HeightChanged (NewHeight As Int, OldHeight As Int)
+	Select recentview
+		Case "Search"
+			If NewHeight < OldHeight Then SearchView1.ActivityHeightChanged(NewHeight - (SearchCircolari.height * 1.5))
+			If NewHeight > OldHeight Then SearchView1.ActivityHeightChanged(SearchView1.maxHeight)
+		Case "nothing"
+			Dim hei As Panel = PanelNothing2.AsView.Parent
+			If NewHeight < OldHeight Then PanelNothing2.Base_Resize(PanelNothing2.AsView.Width, NewHeight - DSBottomNavigationView1.Height - (PanelNothingHeight - hei.Height))
+			If NewHeight > OldHeight Then PanelNothing2.Base_Resize(hei.Width, hei.Height)
+	End Select
+End Sub
+
+Sub SearchView1_ItemClick(Value As String)
+	Select DSBottomNavigationView1.Menu.GetItem(numeroselezionato - 1).Title
+		Case "Ricerca"
+			If Value = "Ricerca più Approfondita" Then
+				page = page + numeroarticoliperpage
+				got = False
+				get_elenco_circolari(False,numeroarticoliperpage,False)
+				Return
+			End If
+		
+			For num = 0 To indirizzi.Size - 1
+				Dim dividi As List = Regex.Split("\|", indirizzi.Get(num))
+				Dim tempy As List = Regex.Split(" \| ", Value)
+				If (dividi.Get(1) = tempy.Get(0)) And (dividi.Get(2) = tempy.Get(1)) Then
+					selected = num
+					Visualizzas(dividi.Get(0), dividi.Get(1), indirizzi.Get(num))
+					Return
+				End If
+			Next
+		
+			Reloadselected
+		Case "Orario"
+			If Value = DocenteLabel.Text Then
+				CLV5.ScrollToItem(CLV5.Size - 1)
+				Return
+			End If
+			
+			DocenteLabel.Text = Value
+			ime.HideKeyboard
+			If CLV5.Size = 1 Then
+				CLV5.Add(ContactsPanel,"")
+			End If
+			CLV5.ScrollToItem(CLV5.Size - 1)
+			AddDays(Value)
+	End Select
+End Sub
+
+Sub SearchChange_Click
+	Dim Bottone As Button = Sender
+	Bottone.Color = 0xFF31E7B6
+	If Bottone.tag = "Circolari" Then Ricerca("circolari")
+	If Bottone.Tag = "Notizie" Then Ricerca("notizie")
+End Sub
+#End Region
+
+#Region Pagina Informazioni
+Sub SetInfos
+	ShowTutorial
+	
+	'Inizializziamo i Pannelli
+	
+	'Pannello Collegamenti (qua è dura)
+	ContactsPanel.RemoveView
+	CLV4.Add(ContactsPanel,"")
+	
+	'Ok..qua viene il bello... settiamo tutti i Collegamenti...PER LA PATRIA!
+	  
+	  'Per prima cosa Impostiamo la Lista
+	  If LinkList.IsInitialized = False Then
+		  LinkList.Initialize
+		  LinkList.Add("logo_scuola_scontorn.png" & "|" & "Sito Cantone" & "|" & veryurl)
+		  LinkList.Add("Facebook.png" & "|" & "Facebook" & "|" & "https://www.facebook.com/liceocantone")
+		  LinkList.Add("moodle.png" & "|" & "Moodle" & "|" & "https://www.cantone.edu.it/moodlecantone/")
+	  End If
+	  
+	  'Per seconda cosa leggiamo la Lista :D
+	  
+	  PanelWeb.RemoveView
+	  
+	  For Each Item As String In LinkList
+		Dim p As B4XView = xui.CreatePanel("")
+		p.SetlayoutAnimated(0, 0, 0, PanelWeb.Width, PanelWeb.height)
+		p.LoadLayout("PanelWeb")
+		Dim current As List = Regex.Split("\|", Item)
+		LinkScroll.Add(p,"")
+		WebSite.SetBackgroundImage(LoadBitmapResize(File.DirAssets, current.Get(0), WebSite.Width, WebSite.Height, True)).Gravity = Gravity.CENTER
+		LinkName.Text = current.Get(1)
+	  Next
+	
+	'Adesso tocca al Pannello per chiamare la Segreteria
+	PhonePanel.RemoveView
+	CLV4.Add(PhonePanel,"")
+	
+	Dim su As StringUtils
+	
+	'Qui per Informazioni sullo Svilupatore (ME BITCH)
+	Dim diff As Int = su.MeasureMultilineTextHeight(MeDescription,MeDescription.Text) - MeDescription.height
+	MeDescription.Height = su.MeasureMultilineTextHeight(MeDescription,MeDescription.Text)
+	Dim parent As Panel = MeDescription.parent
+	parent.Height = parent.Height + diff
+	
+	PanelAboutMe.Height = PanelAboutMe.Height + diff
+	
+	PanelAboutMe.RemoveView
+	CLV4.Add(PanelAboutMe,"")
+	
+	'Qui per contattare lo sviluppatore
+	ContactMePanel.RemoveView
+	CLV4.Add(ContactMePanel,"")
+	
+	'Qui per leggere un pò di Informazioni sulla Scuola
+	Dim diff As Int = su.MeasureMultilineTextHeight(SchoolInfo,SchoolInfo.Text) - SchoolInfo.height
+	SchoolInfo.Height = su.MeasureMultilineTextHeight(SchoolInfo,SchoolInfo.Text)
+	Dim parent As Panel = SchoolInfo.parent
+	parent.Height = parent.Height + diff
+	SchoolInfoPanel.Height = SchoolInfoPanel.Height + diff
+	
+	SchoolInfoPanel.RemoveView
+	CLV4.add(SchoolInfoPanel,"")
+	
+	'Anima le cose
+	Dim ad As AnimationData
+	ad.CLV = CLV4
+	Wait For (CallSub3(Starter, "AnimazioneCLV", ad, Me)) Complete
+End Sub
+
+
+
+Sub PanelWeb_Click
+	Try
+		Try
+			Dim index As Int = LinkScroll.GetItemFromView(Sender)
+		Catch
+			Log("Index errato (PanelWeb_Click)")
+		End Try
+		Dim p As PhoneIntents
+		Try
+			Dim boh As Button = Sender
+		Catch
+			Dim boh As Button
+			boh.Initialize("boh")
+			boh.Tag = "label"
+		End Try
+        
+		If boh.Tag = "Instagram" Then
+			StartActivity(p.OpenBrowser("https://www.instagram.com/lucatarty/"))
+		Else If boh.Tag = "Telegram" Then
+			StartActivity(p.OpenBrowser("https://t.me/Luke3012"))
+		Else If boh.Tag = "label" Then
+			Log("Utente ha Cliccato Label Per Collegamento Esterno")
+			Dim tempy As List = Regex.Split("\|", LinkList.Get(index))
+			StartActivity(p.OpenBrowser(tempy.Get(2)))
+		Else
+			Log("Utente ha Cliccato Bottone Per Collegamento Esterno")
+			Dim tempy As List = Regex.Split("\|", LinkList.Get(index))
+			StartActivity(p.OpenBrowser(tempy.Get(2)))
+		End If
+	Catch
+		snackshow("Si è verificato un errore durante il Caricamento del Sito",True)
+		Log(LastException)
+	End Try
+End Sub
+
+Sub CallSegreteria_Click
+	rp.CheckAndRequest(rp.PERMISSION_CALL_PHONE)
+	Wait For Activity_PermissionResult (Permission As String, Result As Boolean)
+	If Result = False Then snackshow("Impossibile effettuare la chiamata!" & CRLF & "Clicca su Consenti se vuoi Autorizzare.",True)
+	Try
+	Dim PC1 As PhoneCalls
+		StartActivity(PC1.Call("081 803 0377"))
+	Catch
+	End Try
+End Sub
+
+Sub ContactMe_Click
+	Dim msg As Email
+	Dim intent1 As Intent
+	Dim intento As String
+	Dim pm As PackageManager
+	For Each em As String In pm.QueryIntentActivities(msg.getintent)
+		Dim trova As List = Regex.Split("ComposeActivityGmail", em)
+		If trova.Size > 1 Then
+			intento = em
+			Exit
+		End If
+	Next
+
+	msg.Subject="Problemi su Cantone APP Mobile"
+	msg.Body= "Descrivi qui il Problema riscontrato..."
+	msg.To.Add("luca.tartaglia01@gmail.com")
+	intent1 = msg.GetIntent
+	intent1.SetComponent(intento)
+    Try
+		StartActivity(intent1)
+    Catch
+		snackshow("Non hai Gmail Installato! Contatta luca.tartaglia01@gmail.com",True)
+	End Try
+End Sub
+#End Region
+
+#Region Azioni Rapide
+Sub OrariButton_Click
+	gotoAction("orario")
+End Sub
+
+Sub SettingButton_Click
+	gotoAction("impostazioni")
+End Sub
+
+Sub ViewInfo_Click
+	gotoAction("informazioni")
+End Sub
+
+Sub ActionButton_Click
+	Dim boh As Button = Sender
+	
+	If boh.Text = Chr(0xE148) Then
+		EditActions_Click
+		Return
+	End If
+	
+	gotoAction(boh.Tag)
+End Sub
+
+Sub ActionLabel_Click
+	Dim boh As Label = Sender
+	
+	If boh.Text = "Aggiungi" Then
+		EditActions_Click
+		Return
+	End If
+	
+	gotoAction(boh.Tag)
+End Sub
+
+Sub ActionButton_LongClick
+	EditActions_Click
+End Sub
+
+Sub ActionLabel_LongClick
+	EditActions_Click
+End Sub
+
+Sub gotoAction(action As String)
+	If action = "uno" Or action = "due" Or action = "tre" Then
+		Dim leggi As String = Codici.ReadCustomSettings("settings", "action" & action)
+		If leggi <> "" Then
+			action = leggi
+		Else
+			If action = "uno" Then action = "impostazioni"
+			If action = "due" Then action = "orario"
+			If action = "tre" Then action = "informazioni"
+		End If
+	End If
+	
+	Select action
+		Case "orario"
+			DSBottomNavigationView1.Menu.GetItem(4).Title = "Orario"
+			DSBottomNavigationView1.Menu.GetItem(4).Icon = xml.GetDrawable("baseline_date_range_black_24")
+			numeroselezionato = 0
+			DSBottomNavigationView1.CheckedItem = 5
+		Case "impostazioni"
+			DSBottomNavigationView1.Menu.GetItem(4).Title = "Impostazioni"
+			DSBottomNavigationView1.Menu.GetItem(4).Icon = xml.GetDrawable("ic_settings_black_24dp")
+			numeroselezionato = 0
+			DSBottomNavigationView1.CheckedItem = 5
+		Case "informazioni"
+			DSBottomNavigationView1.Menu.GetItem(4).Title = "Informazioni"
+			DSBottomNavigationView1.Menu.GetItem(4).Icon = xml.GetDrawable("ic_help_black_24dp")
+			numeroselezionato = 0
+			DSBottomNavigationView1.CheckedItem = 5
+		Case "avvisi"
+			notop = True
+			ScegliElementi.CheckedItem = 1
+			DSBottomNavigationView1.CheckedItem = 2
+		Case "circolari"
+			notop = True
+			ScegliElementi.CheckedItem = 2
+			DSBottomNavigationView1.CheckedItem = 2
+		Case "notizie"
+			notop = True
+			ScegliElementi.CheckedItem = 3
+			DSBottomNavigationView1.CheckedItem = 2
+		Case "preferiti"
+			DSBottomNavigationView1.CheckedItem = 4
+		Case "ricerca"
+			DSBottomNavigationView1.CheckedItem = 3
+		Case "ricarica"
+			Caricamento("Attendi ...", True)
+			SwipeHome_RefreshRequested
+		Case "pannello"
+			If mode = "classic" Then 
+				NavDrawer.OpenDrawer
+			Else
+				snackshow("Impossibile aprire il Pannello, è stato impostato lo stile moderno, passa a quello Classico.", True)
+			End If
+		Case "scegli"
+			DSBottomNavigationView1.Menu.GetItem(4).Title = "Altro"
+			DSBottomNavigationView1.Menu.GetItem(4).Icon = xml.GetDrawable("baseline_explore_black_24")
+			numeroselezionato = 0
+			DSBottomNavigationView1.CheckedItem = 5
+		Case "eventinotifica"
+			errortype = "vaievento"
+			numeroselezionato = 0
+			DSBottomNavigationView1.CheckedItem = 1
+	End Select
+End Sub
+
+Sub EditActions_Click
+	Dim Vibrate As PhoneVibrate
+	Vibrate.Vibrate(25)	
+	PanelNothing_ShowHide(True, "ActionsEdit")
+	recentview = "actionedit"
+	'Crea gli Elementi
+	Dim elemento As Int = 1
+	Dim lungh As Int = ListIcons.AsView.Width / 3
+	Dim alt As Int = ListIcons.AsView.Height / 2
+	For e = 0 To 4
+		Dim Pannello As Panel
+		Pannello.Initialize("")
+		Pannello.Width = lungh
+		Pannello.Height = alt * 2
+						
+		For u = 0 To 1
+			Dim iconz As Label
+			Dim iconz2 As Label
+			iconz2.Initialize("iconz")
+			iconz.Initialize("iconz")
+			iconz.Tag = Codici.DaSezioneaTitolo(elemento).ToLowerCase
+			iconz.TextSize = 33
+			iconz.TextColor = Colors.Black
+			iconz.Typeface = Typeface.MATERIALICONS
+			iconz.Text = Codici.DaSezioneaIcona(elemento)
+			iconz.Gravity = Gravity.CENTER
+			iconz2.Tag = iconz.Tag
+			iconz2.SingleLine = True
+			iconz2.Text = Codici.DaSezioneaTitolo(elemento)
+			iconz2.Gravity = Gravity.CENTER
+			Pannello.AddView(iconz, 0, u * alt, lungh, alt)
+			Pannello.AddView(iconz2, 0, (u * alt) + ((alt / 100) * 70), lungh, (alt / 100) * 20)
+			iconz2.TextSize = Codici.AdattaTesto(iconz2, iconz2.Text)
+			elemento = elemento + 1
+		Next
+						
+		ListIcons.Add(Pannello, "")
+	Next
+	
+	For i = 1 To 3
+		Dim ueue As String
+		Dim curLabel As Label
+		Dim curLabel2 As Label
+		If i = 1 Then
+			ueue = "uno"
+			curLabel = unoEdit2
+			curLabel2 = unoEdit3
+		End If
+		If i = 2 Then
+			ueue = "due"
+			curLabel = dueEdit2
+			curLabel2 = dueEdit3
+		End If
+		If i = 3 Then
+			ueue = "tre"
+			curLabel = treEdit2
+			curLabel2 = treEdit3
+		End If
+        
+		Dim boh As String = Codici.ReadCustomSettings("settings", "action" & ueue)
+		If boh <> "" Then
+			curLabel.Text = Codici.DaSezioneaIcona(boh)
+			curLabel2.Text = Codici.DaSezioneaTitolo(boh)
+		Else
+			curLabel.Text = Codici.DaSezioneaIcona(i)
+			curLabel2.Text = Codici.DaSezioneaTitolo(i)
+		End If
+		curLabel2.TextSize = Codici.AdattaTesto(curLabel2, curLabel2.Text)
+	Next
+End Sub
+
+Sub iconz_Click
+	Dim boh As Label = Sender
+	
+	Dim curLabel As Label
+	Dim curLabel2 As Label
+	
+	If unoEdit3.Text <> "Aggiungi" And dueEdit3.Text <> "Aggiungi" And treEdit3.Text <> "Aggiungi" Then
+		'Controlla se sono tutti occupati
+		ToastMessageShow("Rimuovi almeno un elemento prima di aggiungerne un altro!", True)
+		Return
+	Else If boh.Tag = Codici.ReadCustomSettings("settings", "actionuno") Or boh.Tag = Codici.ReadCustomSettings("settings", "actiondue") Or boh.Tag = Codici.ReadCustomSettings("settings", "actiontre") Then
+		'Controlla se l'elemento è stato già aggiunto
+		ToastMessageShow("Questo elemento è stato già aggiunto!", True)
+		Return
+	End If
+	
+	If Codici.ReadCustomSettings("settings", "actionuno") = "aggiungi" Then
+		curLabel = unoEdit2
+		curLabel2 = unoEdit3
+		Codici.WriteCustomSettings("settings", "actionuno", boh.Tag)
+	Else If Codici.ReadCustomSettings("settings", "actiondue") = "aggiungi" Then
+		curLabel = dueEdit2
+		curLabel2 = dueEdit3
+		Codici.WriteCustomSettings("settings", "actiondue", boh.Tag)
+	Else If Codici.ReadCustomSettings("settings", "actiontre") = "aggiungi" Then
+		curLabel = treEdit2
+		curLabel2 = treEdit3
+		Codici.WriteCustomSettings("settings", "actiontre", boh.Tag)
+	End If
+	
+	curLabel.Text = Codici.DaSezioneaIcona(boh.Tag)
+	curLabel2.Text = Codici.DaSezioneaTitolo(boh.Tag)
+	
+	curLabel2.TextSize = Codici.AdattaTesto(curLabel2, curLabel2.Text)
+End Sub
+
+Sub iconz_LongClick
+	Dim boh As Label = Sender
+	ToastMessageShow(Codici.DaSezioneaTitolo(boh.Tag), True)
+End Sub
+
+Sub IconRemove_LongClick
+	Dim boh As Label = Sender
+	If boh.Text <> Chr(0xE148) And boh.Text <> "Aggiungi" Then
+		Dim la As Label
+		Dim la2 As Label
+		If boh.Tag = "uno" Then
+			la = unoEdit2
+			la2 = unoEdit3
+		Else If boh.Tag = "due" Then
+			la = dueEdit2
+			la2 = dueEdit3
+		Else If boh.Tag = "tre" Then
+			la = treEdit2
+			la2 = treEdit3
+		End If
+		
+		la.Text = Codici.DaSezioneaIcona("aggiungi")
+		la2.Text = Codici.DaSezioneaTitolo("aggiungi")
+		Codici.WriteCustomSettings("settings", "action" & boh.Tag, "aggiungi")
+		la2.TextSize = Codici.AdattaTesto(la2, la2.Text)
+	Else
+		ToastMessageShow("Premi una delle icone in basso per aggiungere elementi.", True)
+	End If
+End Sub
+
+Sub IconRemove_Click
+	Dim boh As Label = Sender
+	If Not(boh.Text <> Chr(0xE148) And boh.Text <> "Aggiungi") Then ToastMessageShow("Premi una delle icone in basso per aggiungere elementi.", True)
+End Sub
+
+Sub UpdateMenuIcons
+	For i = 1 To 3
+		Dim ueue As String
+		Dim curButton As Button
+		Dim curLabel As Label
+		If i = 1 Then
+			ueue = "uno"
+			curButton = unoButton
+			curLabel = unoLabel
+		End If
+		If i = 2 Then
+			ueue = "due"
+			curButton = dueButton
+			curLabel = dueLabel
+		End If
+		If i = 3 Then
+			ueue = "tre"
+			curButton = treButton
+			curLabel = treLabel
+		End If
+        
+		Dim boh As String = Codici.ReadCustomSettings("settings", "action" & ueue)
+		If boh <> "" Then
+			curButton.Text = Codici.DaSezioneaIcona(boh)
+			curLabel.Text = Codici.DaSezioneaTitolo(boh)
+		Else
+			curButton.Text = Codici.DaSezioneaIcona(i)
+			curLabel.Text = Codici.DaSezioneaTitolo(i)
+		End If
+		
+		curLabel.TextSize = Codici.AdattaTesto(curLabel, curLabel.Text)
+	Next
+End Sub
+#End Region
+
+#Region Orario Scolastico
+Sub SetOrari
+	Caricamento("Scarico i Dati...", True)
+	DocentiPanel.RemoveView
+	CLV5.Add(DocentiPanel,"")
+	ContactsPanel.RemoveView
+	SearchView1.Edit("Digita qui per Cercare Docenti / Classi ...", 60dip)
+    
+	If File.Exists(File.DirInternal, "prof.xls") Then SetOrari_Dati
+    
+	'Ecco i link da cui scegliere:
+	'Mio OneDrive https://onedrive.live.com/download?cid=3781DC0B8F8FC809&resid=3781DC0B8F8FC809%2134882&authkey=ABb0xJyoJBOvAFk
+	'Sito Scuola http://www.cantone.edu.it/web/app_data/orario.xls
+	
+	Wait For(Scarica("https://onedrive.live.com/download?cid=3781DC0B8F8FC809&resid=3781DC0B8F8FC809%2134882&authkey=ABb0xJyoJBOvAFk", "file", "prof.xls", 15000, False)) Complete (Result As String)
+	If Result <> "" Then
+		If File.Exists(File.DirInternal, "prof.xls") Then
+			If Codici.ReadCustomSettings("", "orarisize") = File.Size(File.DirInternal, "prof.xls") Then
+				Log("La grandezza è la stessa! Non è necessario aggiornare il file ...")
+				Return
+			Else
+				Codici.WriteCustomSettings("", "orarisize", File.Size(File.DirInternal, "prof.xls"))
+				snackshow("L'orario scolastico è stato aggiornato con successo!", False)
+			End If
+		End If
+	Else
+		If File.Exists(File.DirInternal, "prof.xls") = False And Starter.inchiusura = False Then
+			dlgdismiss
+			snackshow("Errore Scaricamento Informazioni! Controlla il tuo collegamento ad Internet!",True)
+			DSBottomNavigationView1.CheckedItem = 1
+		End If
+		Return
+    End If
+    
+	SetOrari_Dati
+End Sub
+
+Sub SetOrari_Dati
+	Try
+		'Inizializza i Dati
+		Dim workbook1 As ReadableWorkbook
+		Dim moviesSheet As ReadableSheet
+		workbook1.Initialize(File.DirInternal, "prof.xls")
+		moviesSheet = workbook1.GetSheet(0)
+		Dim dati As List
+		dati.Initialize
+		
+		'Docenti
+		For row = 3 To moviesSheet.RowsCount - 1
+			'Fix per il Docente D, non so perché esista
+			If moviesSheet.GetCellValue(1,row).Replace(" ","") <> "D" And moviesSheet.GetCellValue(1,row).Replace(" ","") <> "" Then dati.Add(Chr(0xF2BE) & " Docente " & moviesSheet.GetCellValue(1,row))
+			If row < moviesSheet.RowsCount - 2 Then
+				'Classi
+				For cur = 2 To moviesSheet.ColumnsCount - 3
+					If moviesSheet.GetCellValue(cur,row).Replace(" ","") <> "" And dati.IndexOf(Chr(0xF0C0) & " Classe " & ClassDecode(moviesSheet.GetCellValue(cur,row))) = -1 Then
+						'Fix per alcune classi: D,
+						If moviesSheet.GetCellValue(cur,row).Contains("1") Or moviesSheet.GetCellValue(cur,row).Contains("2") Or moviesSheet.GetCellValue(cur,row).Contains("3") Or moviesSheet.GetCellValue(cur,row).Contains("4") Or moviesSheet.GetCellValue(cur,row).Contains("5") Then
+							dati.Add(Chr(0xF0C0) & " Classe " & ClassDecode(moviesSheet.GetCellValue(cur,row)))
+						End If
+					End If
+				Next
+			End If
+		Next
+		
+		'Titolo
+		If moviesSheet.GetCellValue(0, 0).Replace(" ", "") <> "" Then
+			Activity.Title = moviesSheet.GetCellValue(0, 0)
+		Else
+			If moviesSheet.GetCellValue(0, 1).Replace(" ", "") <> "" Then Activity.Title = moviesSheet.GetCellValue(0, 1)
+		End If
+		
+		workbook1.Close
+		
+		SearchView1.SetItems(dati,True,60)
+		
+		'Toglie il Pannello Orario
+		If CLV5.Size > 1 Then
+			DocenteLabel.Text = ""
+			CLV5.RemoveAt(CLV5.Size - 1)
+		End If
+		
+		'Codici Finali
+		dlgdismiss
+		
+		Sleep(0)
+		ime.ShowKeyboard(SearchView1.et)
+	Catch
+		Log(LastException)
+		File.Delete(File.DirInternal, "prof.xls")
+		dlgdismiss
+		snackshow("C'è stato un errore durante il Caricamento dell'Orario Scolastico!", True)
+		DSBottomNavigationView1.CheckedItem = 1
+	End Try
+End Sub
+
+Sub AddDays(NomeProf As String)
+	Caricamento("Sto Calcolando le Informazioni...", True)
+	Wait For (CallSub3(Starter, "Sleepy", 500, Me)) Complete
+	LinkScroll.Clear
+	Dim cosowidth As Int
+	Dim cosoleft As Int
+	'Solo la prima volta
+	Dim p As B4XView = xui.CreatePanel("")
+	p.SetlayoutAnimated(0,0,0,420dip,LinkScroll.AsView.Height)
+	p.LoadLayout("GiornoOrario")
+	LinkScroll.Add(p,"")
+	cosowidth = ora1.Width
+	cosoleft = ora1.Left
+	LinkScroll.RemoveAt(0)
+	
+	'Capisci se si sta vedendo una classe oppure un docente
+	NomeProf = NomeProf.ToLowerCase
+	Dim TypeSearch As String = "docente"
+	If NomeProf.ToLowerCase.Contains("classe") Then
+		TypeSearch = "classe"
+		NomeProf = NomeProf.Replace(Chr(0xF0C0) & " classe ", "")
+	Else
+		NomeProf = NomeProf.Replace(Chr(0xF2BE) & " docente ", "")
+	End If
+	
+	
+	Try
+		Dim workbook1 As ReadableWorkbook
+		Dim moviesSheet As ReadableSheet
+		workbook1.Initialize(File.DirInternal, "prof.xls")
+		moviesSheet = workbook1.GetSheet(0)
+		If TypeSearch = "docente" Then
+				Dim NumRiga As Int
+				For row = 4 To moviesSheet.RowsCount - 1
+					If moviesSheet.GetCellValue(1,row).ToLowerCase = NomeProf Then
+						NumRiga = row
+						Exit
+					End If
+				Next
+				Dim Colonna As Int = 2
+				For giorno = 1 To 6
+					Dim p As B4XView = xui.CreatePanel("")
+					p.SetlayoutAnimated(0,0,0,(cosowidth * 2) + (cosoleft * 6),LinkScroll.AsView.Height)
+					p.LoadLayout("GiornoOrario")
+					LinkScroll.Add(p,"")
+					
+					Dim avanza As Int
+					Select giorno
+						Case 1
+							GiornoLabel.Text = "Lunedì"
+							avanza = Colonna + 5
+						Case 2
+							GiornoLabel.Text = "Martedì"
+							avanza = Colonna + 5
+						Case 3
+							GiornoLabel.Text = "Mercoledì"
+							avanza = Colonna + 5
+						Case 4
+							GiornoLabel.Text = "Giovedì"
+							avanza = Colonna + 5
+						Case 5
+							GiornoLabel.Text = "Venerdì"
+							avanza = Colonna + 5
+						Case 6
+							GiornoLabel.Text = "Sabato"
+						    avanza = Colonna - moviesSheet.ColumnsCount - 2
+							'avanza = Colonna + 4 Vecchio metodo
+					End Select
+					
+					Dim giornolibero As Boolean = False
+					If moviesSheet.GetCellValue(Colonna,NumRiga).ToLowerCase.Contains("libero") Then 
+						giornolibero = True
+						ImageLibero.Visible = True
+						GiornoLabel.Text = GiornoLabel.Text & " - Libero"
+					End If
+					For col = Colonna To avanza
+						If giornolibero = True Then Exit
+						Dim val As String = ClassDecode(moviesSheet.GetCellValue(col,NumRiga))
+						If val.Trim = "" Then val = "ORA LIBERA"
+					    If val.Trim = "R" Then val = "RICEVIMENTO"
+					    If val.Trim = "D" Then val = "A DISPOSIZIONE"
+						Select col - Colonna
+							Case 0
+								ora1.Text = ora1.Text & CRLF & val
+							Case 1
+								ora2.Text = ora2.Text & CRLF & val
+							Case 2
+								ora3.Text = ora3.Text & CRLF & val
+							Case 3
+								ora4.Text = ora4.Text & CRLF & val
+							Case 4
+								ora5.Text = ora5.Text & CRLF & val
+							Case 5
+								ora6.Text = ora6.Text & CRLF & val
+						End Select
+					Next
+					
+					Colonna = avanza + 1
+				Next
+		Else If TypeSearch = "classe" Then
+			Dim Colonna As Int = 2
+			For giorno = 1 To 6
+				Dim p As B4XView = xui.CreatePanel("")
+				p.SetlayoutAnimated(0,0,0,(cosowidth * 2) + (cosoleft * 6),LinkScroll.AsView.Height)
+				p.LoadLayout("GiornoOrario")
+				LinkScroll.Add(p,"")
+				
+				Dim avanza As Int
+				Select giorno
+					Case 1
+						GiornoLabel.Text = "Lunedì"
+						avanza = Colonna + 5
+					Case 2
+						GiornoLabel.Text = "Martedì"
+						avanza = Colonna + 5
+					Case 3
+						GiornoLabel.Text = "Mercoledì"
+						avanza = Colonna + 5
+					Case 4
+						GiornoLabel.Text = "Giovedì"
+						avanza = Colonna + 5
+					Case 5
+						GiornoLabel.Text = "Venerdì"
+						avanza = Colonna + 5
+					Case 6
+						GiornoLabel.Text = "Sabato"
+						avanza = Colonna - moviesSheet.ColumnsCount - 2
+				End Select
+				
+				For row = 4 To moviesSheet.RowsCount - 2
+					Dim prof As String = moviesSheet.GetCellValue(1,row)
+					If prof.Replace(" ", "") = "" Then Continue
+					For col = Colonna To avanza
+						If ClassDecode(moviesSheet.GetCellValue(col,row)).ToLowerCase = NomeProf Then
+							Dim val As String = prof
+							Select col - Colonna
+								Case 0
+									ora1.Text = ora1.Text & CRLF & val
+								Case 1
+									ora2.Text = ora2.Text & CRLF & val
+								Case 2
+									ora3.Text = ora3.Text & CRLF & val
+								Case 3
+									ora4.Text = ora4.Text & CRLF & val
+								Case 4
+									ora5.Text = ora5.Text & CRLF & val
+								Case 5
+									ora6.Text = ora6.Text & CRLF & val
+							End Select
+						End If
+					Next
+				Next
+				
+		        If GiornoLabel.Text = "Sabato" And (ora1.Text = "1° Ora") And (ora2.Text = "2° Ora") Then
+					ImageLibero.Visible = True
+					GiornoLabel.Text = GiornoLabel.Text & " - Libero"
+				End If
+				
+				Colonna = avanza + 1
+			Next
+		End If
+		workbook1.Close
+		
+		dlgdismiss
+		CLV5.ScrollToItem(CLV5.Size - 1)
+		LinkScroll.ScrollToItem(0)
+	Catch
+		snackshow("Errore durante il caricamento degli orari!",True)
+		Log(LastException)
+		Try
+			workbook1.close
+		Catch
+		End Try
+	End Try
+	
+	'Piccolo Timer per far filare tutto liscio ...
+	Wait For (CallSub3(Starter, "Sleepy", 250, Me)) Complete
+	
+	'Vede la data
+	Try
+		Sleep(0)
+		
+		Dim day As Int = DateTime.GetDayOfWeek(DateTime.Now)
+		If day = 3 Then LinkScroll.ScrollToItem(1)
+		If day = 4 Then LinkScroll.ScrollToItem(2)
+		If day = 5 Then LinkScroll.ScrollToItem(3)
+		If day = 6 Then LinkScroll.ScrollToItem(4)
+		If day = 7 And GiornoLabel.Text.Contains("Libero") = False Then LinkScroll.ScrollToItem(5)
+	Catch
+		Log("Errore Calcolo del giorno corrente per la data da mostrare, niente panico però")
+	End Try
+End Sub
+
+Sub ClassDecode(Class As String) As String
+	Dim hei As String = Class
+	hei = hei.Replace("[$","")
+	hei = hei.Replace("]","")
+	Return hei.ToUpperCase
+End Sub
+#End Region
+
+#Region PanelNothing
+Sub PanelNothing_ShowHide (Show As Boolean, layout As String)
+	If LoadSet = True Then Return
+	LoadSet = True
+	
+	'Ripristina la grandezza di Default
+	Dim hei As Panel = PanelNothing2.AsView.Parent
+	If Show Then
+		hei.Height = PanelNothingHeight
+		PanelNothing2.AsView.Height = hei.Height
+		PanelNothing2.Base_Resize(hei.Width, hei.Height)
+	End If
+	
+	If (Show And PanelNothing.Visible = False) Or (Show And primavolta) Then
+		PanelNothing.BringToFront
+		PanelNothing2.Clear
+		
+		If layout = "utente" Or layout = "" Then
+			If Codici.ReadCustomSettings("settings", "firsttime") = "true" Then
+				Dim p As B4XView = xui.CreatePanel("")
+				p.SetLayoutAnimated(0, 0, 0, hei.Width, hei.Height)
+				p.LoadLayout("FirstLoad")
+				p.Height = SaveUser.Top + SaveUser.Height
+				PanelNothing2.Add(p, "")
+			Else
+				Dim p As B4XView = xui.CreatePanel("")
+				p.SetLayoutAnimated(0, 0, 0, hei.Width, hei.Height)
+				p.LoadLayout("EditUser")
+				p.Height = SaveUser.Top + SaveUser.Height + 10dip
+				PanelNothing2.Add(p, "")
+				ImpostaUtente(PanelNothing2)
+			End If
+		Else
+			Dim p As B4XView = xui.CreatePanel("")
+			p.SetLayoutAnimated(0, 0, 0, hei.Width, hei.Height)
+			p.LoadLayout(layout)
+			p.Height = SaveUser.Top + SaveUser.Height + 10dip
+			PanelNothing2.Add(p, "")
+		End If
+		
+		'Adatta l'altezza
+		If p.Height < PanelNothingHeight Then
+			hei.height = p.Height + 7dip
+			PanelNothing2.AsView.Height = hei.Height
+			PanelNothing2.Base_Resize(hei.Width, hei.Height)
+		End If
+		hei.Top = (PanelNothing.Height / 2) - (hei.Height / 2)
+		
+		DSBottomNavigationView1.Visible = False
+		If mode = "classic" Then
+			NavDrawer.SetLockMode(NavDrawer.GRAVITY_START, NavDrawer.LOCK_MODE_LOCKED_CLOSED)
+		End If
+	Else If Show = False And PanelNothing.Visible = True Then
+		If recentview = "nothing" Then
+			Try
+				'Salviamo le Cose
+				If NomeUtente.Text.Replace(" ", "") <> "" Then
+					If NomeUtente.Text <> Codici.ReadCustomSettings("user", "name") Then snackshow("Le informazioni sono state salvate correttamente", True)
+					Codici.WriteCustomSettings("user", "name", NomeUtente.Text)
+				End If
+				
+				'Impostiamo i cambiamenti nella Home
+				If Codici.ReadCustomSettings("user", "picture") <> "" Then UserControl.SetBackgroundImage(LoadBitmap(File.DirAssets, Codici.ReadCustomSettings("user", "picture")))
+				If Codici.ReadCustomSettings("user", "name") <> "" Then
+					If Codici.ReadCustomSettings("user", "gender") <> "female" Then 
+						UserText.Text = "Benvenuto " & Codici.ReadCustomSettings("user", "name") & "."
+					Else
+						UserText.Text = "Benvenuta " & Codici.ReadCustomSettings("user", "name") & "."
+					End If
+				End If
+				
+				recentview = "home"
+				
+				If primavolta Then
+					'Questo accadrà solo una volta!
+					Dim Api As Int
+					Dim r As Reflector
+					Api = r.GetStaticField("android.os.Build$VERSION", "SDK_INT")
+					If Api < 21 Then MsgboxAsync("Stai utilizzando l'App su una versione di Android ormai obsoleta." & CRLF & "L'App è ottimizzata per le versioni Android superiori o uguali a 5.0 , alcuni effetti grafici e funzioni potrebbero quindi non essere ottimizzati per il tuo dispositivo.", "Funzionalità limitate")
+					
+					NavDrawer.OpenDrawer
+					snackshow("Benvenuto in CantoneAPP!", True)
+					primavolta = False
+					Codici.ReleaseOrientation
+				End If
+			Catch
+				Log("C'è stato un errore durante il salvataggio delle informazioni di PanelNothing o altro!")
+				Log(LastException)
+			End Try
+		Else If recentview = "actionedit" Then
+			UpdateMenuIcons
+			recentview = "home"
+		End If
+		
+		DSBottomNavigationView1.Visible = True
+		If mode = "classic" Then
+			NavDrawer.SetLockMode(NavDrawer.GRAVITY_START, NavDrawer.LOCK_MODE_UNLOCKED)
+		End If
+	End If
+
+	If Show = True Then
+		hei.Visible = False
+		PanelNothing.Visible = Show
+	End If
+	hei.SetVisibleAnimated(200, Show)
+	Wait For (CallSub3(Starter, "Sleepy", 200, Me)) Complete
+	PanelNothing.SetVisibleAnimated(150, Show)
+	Wait For (CallSub3(Starter, "Sleepy", 150, Me)) Complete
+	If Show = False Then PanelNothing.SendToBack
+	
+	LoadSet = False
+End Sub
+Sub PanelNothing_Click
+	If Codici.ReadCustomSettings("settings", "firsttime") = "true" Then Return
+	PanelNothing_ShowHide(False, "")
+End Sub
+
+Sub UserControl_Click
+	PanelNothing_ShowHide(True, "")
+End Sub
+
+#Region GestioneAccount
+Sub ImpostaUtente(Pannello As CustomListView)
+	If recentview <> "nothing" Then
+		recentview = "nothing"
+	Else
+		'Salviamo le Cose
+		If NomeUtente.Text.Replace(" ", "") <> "" Then Codici.WriteCustomSettings("user", "name", NomeUtente.Text)
+	End If
+	
+	'Inizializza dati
+	Dim first As Boolean = False
+	If Codici.ReadCustomSettings("user", "type") = "" Then first = True
+	LoadSet = True
+	If Codici.ReadCustomSettings("user", "name") = "" Then Codici.WriteCustomSettings("user", "name", "Utente")
+	NomeUtente.Text = Codici.ReadCustomSettings("user", "name")
+	NomeUtente.SelectionStart = NomeUtente.Text.Length
+	
+	'Controlla se ha caricato correttamente
+	If Pannello.Size = 0 Then
+		PanelNothing_ShowHide(False, "")
+		Return
+	End If
+	
+	Dim V As Panel = Pannello.GetPanel(0)
+	For i = 0 To V.NumberOfViews - 1
+		Try
+			Dim boh As Label = V.GetView(i)
+			Select V.GetView(i).Tag
+				Case "typetext"
+					If Codici.ReadCustomSettings("user", "type") <> "" Then boh.Text = "Benvenuto " & Codici.ReadCustomSettings("user", "type") & "."
+					If first Then boh.Text = "Personalizzati."
+				Case "nametext"
+					boh.text = "Ciao " & Codici.ReadCustomSettings("user", "name") & ", come va?"
+					If first Then boh.Text = "Imposta qui il tuo profilo Utente."
+				Case "teacher"
+					boh.Text = ""
+					If Codici.ReadCustomSettings("user", "type") = "Docente" Then boh.Text = Chr(0xF058) & " "
+					If Codici.ReadCustomSettings("user", "gender") = "female" Then
+						Dim bg As Bitmap = LoadBitmapResize(File.DirAssets, "teacherfemale.png", boh.Width, boh.Height, True)
+						If boh.Text <> "" Then Codici.WriteCustomSettings("user", "picture", "teacherfemale.png")
+					Else
+						Dim bg As Bitmap = LoadBitmapResize(File.DirAssets, "teachermale.png", boh.Width, boh.Height, True)
+						If boh.Text <> "" Then Codici.WriteCustomSettings("user", "picture", "teachermale.png")
+					End If
+					boh.SetBackgroundImage(bg).Gravity = Gravity.CENTER
+				Case "student"
+					boh.Text = ""
+					If Codici.ReadCustomSettings("user", "type") = "Studente" Then boh.Text = Chr(0xF058) & " "
+					If Codici.ReadCustomSettings("user", "gender") = "female" Then
+						Dim bg As Bitmap = LoadBitmapResize(File.DirAssets, "studentfemale.png", boh.Width, boh.Height, True)
+						If boh.Text <> "" Then Codici.WriteCustomSettings("user", "picture", "studentfemale.png")
+					Else
+						Dim bg As Bitmap = LoadBitmapResize(File.DirAssets, "studentmale.png", boh.Width, boh.Height, True)
+						If boh.Text <> "" Then Codici.WriteCustomSettings("user", "picture", "studentmale.png")
+					End If
+					boh.SetBackgroundImage(bg).Gravity = Gravity.CENTER
+				Case "male"
+					boh.Text = ""
+					If Codici.ReadCustomSettings("user", "gender") = "male" Then boh.Text = Chr(0xF111)
+				Case "female"
+					boh.Text = ""
+					If Codici.ReadCustomSettings("user", "gender") = "female" Then boh.Text = Chr(0xF111)
+			End Select
+		Catch
+			Log("Errore durante la lettura delle informazioni Utente!")
+			Log(LastException)
+		End Try
+	Next
+	
+	LoadSet = False
+End Sub
+
+Sub NomeUtente_TextChanged (Old As String, New As String)
+	If NomeUtente.Text.Replace(" ", "") = "" Then
+		NomeUtente.Hint = "Non Puoi impostare questo nome Utente!"
+	Else
+		If NomeUtente.Text = Codici.ReadCustomSettings("user", "name") Then
+			NomeUtente.Hint = "Modifica qui il tuo nome"
+		Else
+			NomeUtente.Hint = "Puoi impostare questo nome Utente."
+		End If
+	End If
+	
+	If LoadSet Or PanelNothing2.Size < 1 Then Return
+	Try
+		Dim V As Panel = PanelNothing2.GetPanel(0)
+		For i = 0 To V.NumberOfViews - 1
+			Dim boh As Label = V.GetView(i)
+			If boh.Tag = "nametext" Then
+				boh.text = "Ciao " & NomeUtente.Text & ", come va?"
+				Exit
+			End If
+		Next
+	Catch
+		Log("Ignora quest'errore, riguarda il tentativo di modifica del testo del Nome Utente (è lungo)")
+		Log(LastException)
+	End Try
+End Sub
+
+Sub SelectDocente_Click
+	Codici.WriteCustomSettings("user", "type", "Docente")
+	ImpostaUtente(PanelNothing2)
+End Sub
+
+Sub SelectStudente_Click
+	Codici.WriteCustomSettings("user", "type", "Studente")
+	ImpostaUtente(PanelNothing2)
+End Sub
+
+Sub SelectMale_Click
+	Codici.WriteCustomSettings("user", "gender", "male")
+	ImpostaUtente(PanelNothing2)
+End Sub
+
+Sub SelectFemale_Click
+	Codici.WriteCustomSettings("user", "gender", "female")
+	ImpostaUtente(PanelNothing2)
+End Sub
+#End Region
+#End Region
+
+#Region Visualizza
+Sub Visualizzas (vurl As String, vtitle As String, vindirizzo As String)
+	Visualizza.urlw = vurl
+	Visualizza.title = vtitle
+	Visualizza.indirizzo = vindirizzo
+	errortype = "visualizzaview"
+	
+	Log("Visualizzo: " & CRLF & "Url: " & vurl & CRLF & "Titolo: " & vtitle & CRLF & "Indirizzo: " & vindirizzo)
+	StartActivity("Visualizza")
+	
+	Codici.AddSeen(vindirizzo)
+End Sub
+Sub ErroreGenerico
+	If errortype = "generico" Then Msgbox2Async("Uh-oh, qualcosa è andato storto..."& CRLF & CRLF & "Per aiutare a risolvere il problema, recati nella Pagina Informazioni e contatta lo Sviluppatore con il pulsante apposito.", "Caricamento Fallito!", "", "Chiudi", "", Null, True)
+	If errortype = "connessione" Then Msgbox2Async("Errore di Scaricamento Informazioni! " & CRLF & CRLF & "[CAUSE POSSIBILI]:" & CRLF & "Sito in Manutenzione / Connessione Scadente ...", "Ottenimento Informazioni Fallito!", "", "Torna Indietro", "", Null, True)
+	If errortype = "vuoto" Then Msgbox2Async("L'articolo è vuoto!", "Caricamento Fallito!", "", "Chiudi", "", Null, True)
+	If errortype = "pausa" Then Visualizzas(Visualizza.urlw, Visualizza.title, Visualizza.indirizzo)
+	
+	errortype = ""
+End Sub
+
+Private Sub Scarica(link As String, tipo As String, posizione As String, timeout As Int, cache As Boolean) As ResumableSub
+	Dim dd As DownloadDataMio
+	dd.link = link
+	dd.tipo = tipo
+	dd.posizione = posizione
+	dd.timeout = timeout
+	dd.cache = cache
+	dd.attivita = Me
+	dd.attivitaname = "Main"
+	
+	Wait For (CallSub2(Starter, "Scarica", dd)) Complete (Value As String)
+	Return Value
+End Sub
+#End Region
+
+#Region PannelloZoomImmagine
+Sub ImageAvviso_Click
+	Dim ImageAvvisos As ImageView = Sender
+	If ImageAvvisos.Tag = "" Then Return
+	
+	Caricamento("Scarico l'Immagine ...", True)
+	File.Delete(File.DirInternalCache, "immagineavvisocache")
+	Wait For(Scarica(ImageAvvisos.Tag, "file", "immagineavvisocache", 0, True)) Complete (Result As String)
+    dlgdismiss
+	
+	If Result <> "" Then
+		PanelNothing_ShowHide(True, "ZoomImmagine")
+	    #if B4A
+		Dim jo As JavaObject = Me
+		jo.RunMethod("zoom", Array(ImmagineZoom))
+        #End If
+		ImmagineZoom.LoadHtml($"<img src="${xui.FileUri(File.DirInternalCache, "immagineavvisocache")}"/>"$)
+	Else
+		PanelNothing_ShowHide(False, "ZoomImmagine")
+		snackshow("Si è verificato un errore durante il caricamento dell'immagine! Riprova.", True)
+	End If
+End Sub
+
+#if Java
+public static void zoom(android.webkit.WebView wv) {
+   wv.getSettings().setUseWideViewPort(true);
+   wv.setInitialScale(1);
+}
+#End If
+#End Region
